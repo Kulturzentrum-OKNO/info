@@ -183,6 +183,13 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 .lb img, .lb video { max-width: 100%; max-height: 100%; object-fit: contain; }
 .lb-x { position: absolute; top: 12px; right: 16px; color: #fff; font-size: 34px; background: none; border: 0; cursor: pointer; line-height: 1; }
 .space > * { cursor: zoom-in; }
+#kurse { background: #fbf4e4; }
+#kurse h2 { color: var(--ink); }
+.ring { position: relative; display: inline-block; padding: 2px 16px 0; margin-left: -8px; }
+.ring .oval { position: absolute; left: -10px; top: -14px; width: calc(100% + 20px); height: calc(100% + 28px); overflow: visible; color: var(--red); pointer-events: none; }
+#kurse .sub { margin-top: 30px; }
+.chip { display: inline-block; background: var(--ink); color: var(--paper); padding: 5px 12px; border-radius: 999px; font-size: 13px; letter-spacing: 0.08em; }
+.course .meta { font-size: 16px; line-height: 1.45; max-width: 40em; }
 </style>
 </head>
 <body>
@@ -283,17 +290,17 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 
   <section id="kurse">
     <div class="wrap">
-      <h2>Kurse</h2>
-      <p class="lead" style="margin-bottom:6px">Eine Probestunde in jeder Gruppe kostet 30 €. Klickt auf einen Kurs, um mehr zu erfahren. Mehr über unsere Lehrerinnen erzählen wir auf <a href="https://www.instagram.com/okno_kultur/">Instagram</a>.</p>
+      <h2><span class="ring">Kurse<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
+      <p class="lead" style="margin-bottom:6px">Kommt zu uns zum Spielen, Gestalten und Ausprobieren! Die erste Probestunde in jeder Gruppe kostet 30 €, und wenn es euch gefällt, bleibt ihr einfach dabei. Klickt auf einen Kurs, um mehr zu erfahren. Über unsere Lehrerinnen erzählen wir mit viel Liebe auf <a href="https://www.instagram.com/okno_kultur/">Instagram</a>.</p>
 
-      <p class="sub">Für Kinder</p>
+      <p class="sub"><span class="chip">Für Kinder</span></p>
 
       <details class="course c-peach">
         <summary>
           <span class="sticker">Plätze frei</span>
           <span class="title">Small Stories Theater Kids</span>
           <span class="hook">Puppen, Masken, Schattentheater und echte Aufführungen, die sich die Kinder selbst ausdenken und spielen</span>
-          <span class="meta">Theaterstudio · 6–9 Jahre · Mo und Mi, 16:45–18:30</span>
+          <span class="meta">Theaterstudio für Kinder von 6 bis 9 Jahren. Wir treffen uns montags und mittwochs von 16:45 bis 18:30.</span>
           <span class="price">100 € im Monat</span>
         </summary>
         <div class="body">
@@ -313,8 +320,8 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
           <span class="sticker">Warteliste</span>
           <span class="title">Animation für Kinder</span>
           <span class="hook">Wir erwecken Zeichnungen zum Leben und machen eigene Trickfilme</span>
-          <span class="meta">Neuer Kurs · Start im Januar</span>
-          <span class="price">Details folgen</span>
+          <span class="meta">Ein ganz neuer Kurs für Kinder, los geht es im Januar!</span>
+          <span class="price">Details folgen bald, auf die Warteliste könnt ihr schon jetzt</span>
         </summary>
         <div class="body">
           <p>Im Januar startet bei OKNO ein Animationskurs für Kinder. Alle Details geben wir bald bekannt.</p>
@@ -323,14 +330,14 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
         </div>
       </details>
 
-      <p class="sub">Für Erwachsene</p>
+      <p class="sub"><span class="chip">Für Erwachsene</span></p>
 
-      <details class="course c-white">
+      <details class="course c-lilac">
         <summary>
           <span class="sticker">Plätze frei</span>
           <span class="title">Small Stories Theater Lab</span>
           <span class="hook">Theater, Stimme, Bewegung und Kunsttherapie: spielen ganz ohne Bewertung</span>
-          <span class="meta">Kreativ- und Theaterstudio für Erwachsene · Mo und Mi, 19:00–21:30</span>
+          <span class="meta">Für Erwachsene, die spielen, gestalten und einfach mal durchatmen wollen. Wir treffen uns montags und mittwochs von 19:00 bis 21:30.</span>
           <span class="price">120 € im Monat</span>
         </summary>
         <div class="body">
