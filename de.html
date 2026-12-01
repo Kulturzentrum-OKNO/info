@@ -178,6 +178,11 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 @media (prefers-reduced-motion: no-preference) {
   .btn, nav a { transition: background 0.15s, color 0.15s, border-color 0.15s; }
 }
+.lb { position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,.9); display: none; align-items: center; justify-content: center; padding: 20px; cursor: zoom-out; }
+.lb.on { display: flex; }
+.lb img, .lb video { max-width: 100%; max-height: 100%; object-fit: contain; }
+.lb-x { position: absolute; top: 12px; right: 16px; color: #fff; font-size: 34px; background: none; border: 0; cursor: pointer; line-height: 1; }
+.gallery > *, .space > * { cursor: zoom-in; }
 </style>
 </head>
 <body>
@@ -187,8 +192,8 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
     <nav aria-label="Menü">
       <a href="#afisha">Programm</a>
       <a href="#kurse">Kurse</a>
-      <a href="#pravila">Regeln</a>
       <a href="#miete">Raummiete</a>
+      <a href="#pravila">Regeln</a>
       <a href="#kontakt">Kontakt</a>
       <a class="lang" href="./" lang="ru" hreflang="ru">RU</a>
     </nav>
@@ -362,16 +367,44 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
     </div>
   </section>
 
-  <section id="zhizn">
+  <section id="miete">
     <div class="wrap">
-      <h2>So ist es bei uns</h2>
-      <div class="gal-head"><p class="note" style="margin:0">Zur Seite wischen</p><span><button class="gal-btn" type="button" data-gal="gal-main" data-dir="-1" aria-label="Zurück">←</button><button class="gal-btn" type="button" data-gal="gal-main" data-dir="1" aria-label="Weiter">→</button></span></div>
-      <div class="gallery" id="gal-main">
-        <img src="img/g1.jpg" alt="Party im OKNO" loading="lazy">
-        <video src="img/craft.mp4" poster="img/craft_poster.jpg" autoplay muted loop playsinline aria-label="Kreativwerkstatt im OKNO"></video>
-        <img src="img/kids.jpg" alt="Kinder im Theaterkurs an der Wendeltreppe" loading="lazy">
-        <video src="img/guitar.mp4" poster="img/guitar_poster.jpg" autoplay muted loop playsinline aria-label="Akustikkonzert im OKNO"></video>
-        <img src="img/g9.jpg" alt="Konzert im OKNO" loading="lazy" style="object-position:50% 40%">
+      <h2>Der Raum von OKNO für eure Ideen</h2>
+      <p class="lead" style="margin-bottom:10px">OKNO ist ein gemütlicher Ort, den ihr für eure Vorträge, Workshops, Konzerte, Treffen und Vorführungen nutzen könnt. Wir geben euch gern Raum und Zeit und helfen, wenn ihr möchtet, auch bei der Organisation.</p>
+      <h3 class="s">Was euch erwartet</h3>
+      <p style="margin:0">Ein Raum auf zwei Etagen, im Saal bis zu 40 Gäste. Beamer, Leinwand und Tonanlage sind vorhanden.</p>
+      <div class="space">
+        <img src="img/r_hall.jpg" alt="Der Saal von OKNO: großes Fenster, Licht und Wendeltreppe nach oben" loading="lazy">
+        <img src="img/r_window.jpg" alt="Sitzstufen für Gäste am Fenster" loading="lazy">
+        <img src="img/r_lounge.jpg" alt="Obere Etage: Lounge mit Sofa und Sessel" loading="lazy">
+        <img src="img/r_kitchen.jpg" alt="Küche" loading="lazy">
+      </div>
+      <h3 class="s">Wählt euer Format (ab 2 Stunden)</h3>
+      <div class="packs">
+        <div class="pack c-peach"><span class="ico">🔑</span><h3>Nur der Saal</h3><div class="pp">20 € <small>/ Stunde</small></div><p>Für alle, die alles selbst machen. Wir geben euch den Raum, ihr füllt ihn mit eurer Veranstaltung. Ohne Technik und ohne Werbung von unserer Seite.</p></div>
+        <div class="pack c-lilac"><span class="ico">🎬</span><h3>Saal mit Technik</h3><div class="pp">30 € <small>/ Stunde</small></div><p>Alles wie oben, plus Beamer, Leinwand und Ton. Ideal für Vorträge, Vorführungen und Präsentationen, die ihr selbst bewerbt.</p></div>
+        <div class="pack c-blue"><span class="ico">✨</span><h3>Alles inklusive</h3><div class="pp">50 € <small>/ Stunde</small></div><p>Saal, Technik und unsere Unterstützung: Wir erzählen auf Instagram, Telegram und der Website von euch, nehmen euch in unsere Digests auf, teilen es mit unseren Partnern und übernehmen den Ticketverkauf.</p></div>
+      </div>
+      <div class="rent-cols">
+        <div>
+          <h3>Dazu buchbar</h3>
+          <ul>
+            <li>Eine Person vor Ort, die eure Gäste empfängt und während der ganzen Veranstaltung da ist: 50 € pauschal.</li>
+            <li>Gezielte Online-Werbung: Das Budget besprechen wir gemeinsam.</li>
+          </ul>
+          <h3>So bucht ihr</h3>
+          <p style="margin:0">Schreibt uns, und wir finden einen Termin für euch: <a href="https://www.instagram.com/okno_kultur/">Instagram @okno_kultur</a> · <a href="https://t.me/okno_kultur_admin">Telegram @okno_kultur_admin</a> · <a href="mailto:okno@bgff.de">okno@bgff.de</a></p>
+        </div>
+        <div>
+          <h3>Buchung und Stornierung</h3>
+          <ul>
+            <li>Um den Termin zu sichern, zahlt ihr 50 % des Preises an.</li>
+            <li>Die restlichen 50 % zahlt ihr eine Woche vor der Veranstaltung.</li>
+            <li>Kostenlos stornieren könnt ihr bis spätestens zwei Wochen vor dem Termin. Danach wird die Anzahlung nicht erstattet.</li>
+            <li>Nach vollständiger Zahlung ist keine kostenlose Stornierung mehr möglich.</li>
+            <li>Die Mietzeit zählt ab dem Moment, in dem ihr den Schlüssel abholt, bis ihr ihn wieder in den Safe legt.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -428,44 +461,16 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
     </div>
   </section>
 
-  <section id="miete">
+  <section id="zhizn">
     <div class="wrap">
-      <h2>Der Raum von OKNO für eure Ideen</h2>
-      <p class="lead" style="margin-bottom:10px">OKNO ist ein gemütlicher Ort, den ihr für eure Vorträge, Workshops, Konzerte, Treffen und Vorführungen nutzen könnt. Wir geben euch gern Raum und Zeit und helfen, wenn ihr möchtet, auch bei der Organisation.</p>
-      <h3 class="s">Was euch erwartet</h3>
-      <p style="margin:0">Ein Raum auf zwei Etagen, im Saal bis zu 40 Gäste. Beamer, Leinwand und Tonanlage sind vorhanden.</p>
-      <div class="space">
-        <img src="img/r_hall.jpg" alt="Der Saal von OKNO: großes Fenster, Licht und Wendeltreppe nach oben" loading="lazy">
-        <img src="img/r_window.jpg" alt="Sitzstufen für Gäste am Fenster" loading="lazy">
-        <img src="img/r_lounge.jpg" alt="Obere Etage: Lounge mit Sofa und Sessel" loading="lazy">
-        <img src="img/r_kitchen.jpg" alt="Küche" loading="lazy">
-      </div>
-      <h3 class="s">Wählt euer Format (ab 2 Stunden)</h3>
-      <div class="packs">
-        <div class="pack c-peach"><span class="ico">🔑</span><h3>Nur der Saal</h3><div class="pp">20 € <small>/ Stunde</small></div><p>Für alle, die alles selbst machen. Wir geben euch den Raum, ihr füllt ihn mit eurer Veranstaltung. Ohne Technik und ohne Werbung von unserer Seite.</p></div>
-        <div class="pack c-lilac"><span class="ico">🎬</span><h3>Saal mit Technik</h3><div class="pp">30 € <small>/ Stunde</small></div><p>Alles wie oben, plus Beamer, Leinwand und Ton. Ideal für Vorträge, Vorführungen und Präsentationen, die ihr selbst bewerbt.</p></div>
-        <div class="pack c-blue"><span class="ico">✨</span><h3>Alles inklusive</h3><div class="pp">50 € <small>/ Stunde</small></div><p>Saal, Technik und unsere Unterstützung: Wir erzählen auf Instagram, Telegram und der Website von euch, nehmen euch in unsere Digests auf, teilen es mit unseren Partnern und übernehmen den Ticketverkauf.</p></div>
-      </div>
-      <div class="rent-cols">
-        <div>
-          <h3>Dazu buchbar</h3>
-          <ul>
-            <li>Eine Person vor Ort, die eure Gäste empfängt und während der ganzen Veranstaltung da ist: 50 € pauschal.</li>
-            <li>Gezielte Online-Werbung: Das Budget besprechen wir gemeinsam.</li>
-          </ul>
-          <h3>So bucht ihr</h3>
-          <p style="margin:0">Schreibt uns, und wir finden einen Termin für euch: <a href="https://www.instagram.com/okno_kultur/">Instagram @okno_kultur</a> · <a href="https://t.me/okno_kultur_admin">Telegram @okno_kultur_admin</a> · <a href="mailto:okno@bgff.de">okno@bgff.de</a></p>
-        </div>
-        <div>
-          <h3>Buchung und Stornierung</h3>
-          <ul>
-            <li>Um den Termin zu sichern, zahlt ihr 50 % des Preises an.</li>
-            <li>Die restlichen 50 % zahlt ihr eine Woche vor der Veranstaltung.</li>
-            <li>Kostenlos stornieren könnt ihr bis spätestens zwei Wochen vor dem Termin. Danach wird die Anzahlung nicht erstattet.</li>
-            <li>Nach vollständiger Zahlung ist keine kostenlose Stornierung mehr möglich.</li>
-            <li>Die Mietzeit zählt ab dem Moment, in dem ihr den Schlüssel abholt, bis ihr ihn wieder in den Safe legt.</li>
-          </ul>
-        </div>
+      <h2>So ist es bei uns</h2>
+      <div class="gal-head"><p class="note" style="margin:0">Zur Seite wischen</p><span><button class="gal-btn" type="button" data-gal="gal-main" data-dir="-1" aria-label="Zurück">←</button><button class="gal-btn" type="button" data-gal="gal-main" data-dir="1" aria-label="Weiter">→</button></span></div>
+      <div class="gallery" id="gal-main">
+        <img src="img/g1.jpg" alt="Party im OKNO" loading="lazy">
+        <video src="img/craft.mp4" poster="img/craft_poster.jpg" autoplay muted loop playsinline aria-label="Kreativwerkstatt im OKNO"></video>
+        <img src="img/kids.jpg" alt="Kinder im Theaterkurs an der Wendeltreppe" loading="lazy">
+        <video src="img/guitar.mp4" poster="img/guitar_poster.jpg" autoplay muted loop playsinline aria-label="Akustikkonzert im OKNO"></video>
+        <img src="img/g9.jpg" alt="Konzert im OKNO" loading="lazy" style="object-position:50% 40%">
       </div>
     </div>
   </section>
@@ -501,6 +506,18 @@ document.querySelectorAll('.gal-btn').forEach(function (b) {
     g.scrollBy({ left: Number(b.dataset.dir) * (g.firstElementChild.offsetWidth + 14), behavior: 'smooth' });
   });
 });
+</script>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="lb-x" type="button" aria-label="×">×</button></div>
+<script>
+(function(){var lb=document.getElementById('lb');
+function close(){lb.classList.remove('on');var m=lb.querySelector('img,video');if(m)m.remove();}
+document.querySelectorAll('.gallery > img, .gallery > video, .space > img, .space > video').forEach(function(el){
+  el.addEventListener('click',function(){var c;
+    if(el.tagName==='IMG'){c=document.createElement('img');c.src=el.currentSrc||el.src;c.alt=el.alt;}
+    else{c=document.createElement('video');c.src=el.currentSrc||el.src;c.autoplay=true;c.loop=true;c.muted=true;c.playsInline=true;c.controls=true;}
+    lb.appendChild(c);lb.classList.add('on');});});
+lb.addEventListener('click',function(e){if(e.target.tagName!=='VIDEO')close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
 </script>
 </body>
 </html>
