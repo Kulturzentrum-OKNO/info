@@ -123,6 +123,7 @@ details[open] > summary { border-bottom: 2px solid var(--ink); }
 .c-peach > summary, .c-peach .body { background: var(--peach); }
 .c-lilac > summary, .c-lilac .body { background: var(--lilac); }
 .c-blue > summary, .c-blue .body { background: var(--blue); }
+.c-yellow > summary, .c-yellow .body { background: var(--yellow); }
 .c-white > summary .title::before { content: ""; display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--red); margin-right: 10px; border: 2px solid var(--ink); vertical-align: 2px; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 4px 0 16px; padding: 0; }
 .tags li { border: 1.5px solid var(--ink); border-radius: 999px; padding: 2px 12px; font-size: 14.5px; }
@@ -198,6 +199,14 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 #afisha h2 { color: var(--red); }
 .ring.ink .oval { color: var(--ink); }
 .course .title { color: var(--red); }
+.hero-block { background: #f3ece4; }
+.course > summary, .course .body { background: var(--paper) !important; }
+.course { border-left: 12px solid var(--peach) !important; }
+.course.c-yellow { border-left-color: var(--yellow) !important; }
+.course.c-lilac { border-left-color: var(--lilac) !important; }
+.course.c-peach .tags li, .course.c-peach .fact { background: var(--peach); }
+.course.c-yellow .tags li, .course.c-yellow .fact { background: var(--yellow); }
+.course.c-lilac .tags li, .course.c-lilac .fact { background: var(--lilac); }
 </style>
 </head>
 <body>
@@ -323,7 +332,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
         </div>
       </details>
 
-      <details class="course c-blue">
+      <details class="course c-yellow">
         <summary>
           <span class="sticker">Warteliste</span>
           <span class="title">Animation für Kinder</span>
