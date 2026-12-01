@@ -48,6 +48,11 @@ nav a:hover { border-bottom-color: var(--ink); }
 .ph { background: var(--soft); border: 2px dashed #b5b5b5; color: var(--muted); display: flex; align-items: center; justify-content: center; text-align: center; font-size: 14px; padding: 12px; }
 .hero-photo { aspect-ratio: 3 / 2; width: 100%; margin-top: 0; object-position: 50% 60%; object-fit: cover; display: block; }
 #zhizn h2 { margin-bottom: 8px; }
+.hero-block { padding-bottom: 8px; }
+.hero-block .hero { padding-top: 30px; padding-bottom: 18px; }
+.course-gal { margin: 4px 0 18px; }
+.course-gal > * { width: min(78vw, 300px); }
+.course .hook { grid-column: 1; font-size: 17px; font-weight: 600; line-height: 1.35; margin: 2px 0 2px; max-width: 36em; }
 .gallery { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 0 14px; -webkit-overflow-scrolling: touch; }
 .gallery > * { flex: none; width: min(78vw, 340px); height: auto; aspect-ratio: 4 / 3; scroll-snap-align: start; object-fit: cover; display: block; }
 .gallery video { background: #111; }
@@ -187,24 +192,22 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 </header>
 
 <main id="top">
-  <div class="wrap hero">
-    <div>
-    <h1>Kulturzentrum OKNO</h1>
-    <p class="where">Brunnenstraße 69 <span>·</span> Berlin-Mitte <span>·</span> U8 Voltastraße</p>
-    <p class="lead">Площадка для лекций, концертов, кино и встреч в Берлин-Митте: двухэтажное пространство и зал до 40 зрителей. А ещё курсы для детей и взрослых.</p>
-    <div class="actions">
-      <a class="btn" href="#kurse">Наши курсы</a>
-      <a class="btn ghost" href="#miete">Арендовать пространство</a>
+  <section class="hero-block" id="zhizn">
+    <div class="wrap hero">
+      <div>
+        <h1>Kulturzentrum OKNO</h1>
+        <p class="where">Brunnenstraße 69 <span>·</span> Berlin-Mitte <span>·</span> U8 Voltastraße</p>
+        <p class="lead">Культурный центр в Берлин-Митте: лекции, кино, концерты и мастер-классы, а ещё курсы для детей и взрослых.</p>
+        <div class="actions">
+          <a class="btn" href="#afisha">Афиша</a>
+          <a class="btn ghost" href="#kurse">Курсы для детей и взрослых</a>
+        </div>
+        <p class="social"><a href="https://www.instagram.com/okno_kultur">Instagram</a><a href="https://t.me/okno_kultur">Telegram</a><a href="#kontakt">Как нас найти</a></p>
+      </div>
     </div>
-    <p class="social"><a href="https://www.instagram.com/okno_kultur">Instagram</a><a href="https://t.me/okno_kultur">Telegram</a><a href="#kontakt">Как нас найти</a></p>
-    </div>
-  </div>
-
-  <section id="zhizn">
     <div class="wrap">
-      <h2>Как у нас</h2>
-      <div class="gal-head"><p class="note" style="margin:0">Листайте вбок</p><span><button class="gal-btn" type="button" data-dir="-1" aria-label="Назад">←</button><button class="gal-btn" type="button" data-dir="1" aria-label="Вперёд">→</button></span></div>
-      <div class="gallery">
+      <div class="gal-head"><p class="note" style="margin:0">Листайте вбок</p><span><button class="gal-btn" type="button" data-gal="gal-main" data-dir="-1" aria-label="Назад">←</button><button class="gal-btn" type="button" data-gal="gal-main" data-dir="1" aria-label="Вперёд">→</button></span></div>
+      <div class="gallery" id="gal-main">
         <video src="img/hall.mp4" poster="img/hall_poster.jpg" autoplay muted loop playsinline aria-label="Зал OKNO перед показом фильма"></video>
         <img src="img/g1.jpg" alt="Вечеринка в OKNO" loading="lazy">
         <video src="img/craft.mp4" poster="img/craft_poster.jpg" autoplay muted loop playsinline aria-label="Творческая мастерская в OKNO"></video>
@@ -237,7 +240,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
       <details class="ev">
         <summary>
           <span class="date">06.12<small>ВС · 17:30</small></span>
-          <span><span class="title">OKNO × Easy Pieces: роуд-муви</span><span class="meta">Лекция, обсуждение и напитки · <b class="hot">билеты разбирают как горячие пирожки</b></span></span>
+          <span><span class="title">OKNO × Easy Pieces: роуд-муви</span><span class="meta">Лекция, обсуждение и напитки</span></span>
           <span class="sticker">Уже в это воскресенье</span>
         </summary>
         <div class="body">
@@ -285,11 +288,16 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
       <p class="lead" style="margin-bottom:6px">Пробное занятие в любую группу – 30 €. Нажмите на курс, чтобы прочитать подробности. О каждом преподавателе подробнее рассказываем в нашем <a href="https://www.instagram.com/okno_kultur/">Instagram</a>.</p>
 
       <p class="sub">Детские курсы</p>
+      <div class="gallery course-gal" id="gal-kids">
+        <img src="img/kids.jpg" alt="Дети на занятии театральной студии у винтовой лестницы" loading="lazy">
+        <video src="img/craft.mp4" poster="img/craft_poster.jpg" autoplay muted loop playsinline aria-label="Творческая мастерская: мастерим кукол"></video>
+      </div>
 
       <details class="course c-peach">
         <summary>
           <span class="sticker">Открыта запись</span>
           <span class="title">Small Stories Theater Kids</span>
+          <span class="hook">Куклы, маски, театр теней и настоящие спектакли, которые дети придумывают и играют сами</span>
           <span class="meta">Театральная студия · 6–9 лет · пн и ср, 16:45–18:30</span>
           <span class="price">Абонемент 100 € в месяц</span>
         </summary>
@@ -309,6 +317,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
         <summary>
           <span class="sticker">Лист ожидания</span>
           <span class="title">Детская анимация</span>
+          <span class="hook">Учимся оживлять рисунки и создавать свои мультфильмы</span>
           <span class="meta">Новый курс · старт в январе</span>
           <span class="price">Подробности появятся позже</span>
         </summary>
@@ -325,6 +334,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
         <summary>
           <span class="sticker">Открыта запись</span>
           <span class="title">Small Stories Theater Lab</span>
+          <span class="hook">Театр, голос, движение и арт-терапия: здесь можно играть без оценок</span>
           <span class="meta">Студия творчества и театра для взрослых · пн и ср, 19:00–21:30</span>
           <span class="price">Абонемент 120 € в месяц</span>
         </summary>
@@ -483,7 +493,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 <script>
 document.querySelectorAll('.gal-btn').forEach(function (b) {
   b.addEventListener('click', function () {
-    var g = document.querySelector('.gallery');
+    var g = document.getElementById(b.dataset.gal) || document.querySelector('.gallery');
     g.scrollBy({ left: Number(b.dataset.dir) * (g.firstElementChild.offsetWidth + 14), behavior: 'smooth' });
   });
 });

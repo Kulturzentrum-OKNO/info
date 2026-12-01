@@ -48,6 +48,11 @@ nav a:hover { border-bottom-color: var(--ink); }
 .ph { background: var(--soft); border: 2px dashed #b5b5b5; color: var(--muted); display: flex; align-items: center; justify-content: center; text-align: center; font-size: 14px; padding: 12px; }
 .hero-photo { aspect-ratio: 3 / 2; width: 100%; margin-top: 0; object-position: 50% 60%; object-fit: cover; display: block; }
 #zhizn h2 { margin-bottom: 8px; }
+.hero-block { padding-bottom: 8px; }
+.hero-block .hero { padding-top: 30px; padding-bottom: 18px; }
+.course-gal { margin: 4px 0 18px; }
+.course-gal > * { width: min(78vw, 300px); }
+.course .hook { grid-column: 1; font-size: 17px; font-weight: 600; line-height: 1.35; margin: 2px 0 2px; max-width: 36em; }
 .gallery { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 0 14px; -webkit-overflow-scrolling: touch; }
 .gallery > * { flex: none; width: min(78vw, 340px); height: auto; aspect-ratio: 4 / 3; scroll-snap-align: start; object-fit: cover; display: block; }
 .gallery video { background: #111; }
@@ -187,24 +192,22 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 </header>
 
 <main id="top">
-  <div class="wrap hero">
-    <div>
-    <h1>Kulturzentrum OKNO</h1>
-    <p class="where">Brunnenstraße 69 <span>·</span> Berlin-Mitte <span>·</span> U8 Voltastraße</p>
-    <p class="lead">Ein Ort für Vorträge, Konzerte, Kino und Treffen in Berlin-Mitte: zwei Etagen und ein Saal für bis zu 40 Gäste. Dazu Kurse für Kinder und Erwachsene.</p>
-    <div class="actions">
-      <a class="btn" href="#kurse">Unsere Kurse</a>
-      <a class="btn ghost" href="#miete">Raum mieten</a>
+  <section class="hero-block" id="zhizn">
+    <div class="wrap hero">
+      <div>
+        <h1>Kulturzentrum OKNO</h1>
+        <p class="where">Brunnenstraße 69 <span>·</span> Berlin-Mitte <span>·</span> U8 Voltastraße</p>
+        <p class="lead">Ein Kulturzentrum in Berlin-Mitte: Vorträge, Kino, Konzerte und Workshops, dazu Kurse für Kinder und Erwachsene.</p>
+        <div class="actions">
+          <a class="btn" href="#afisha">Programm</a>
+          <a class="btn ghost" href="#kurse">Kurse für Kinder und Erwachsene</a>
+        </div>
+        <p class="social"><a href="https://www.instagram.com/okno_kultur">Instagram</a><a href="https://t.me/okno_kultur">Telegram</a><a href="#kontakt">So findet ihr uns</a></p>
+      </div>
     </div>
-    <p class="social"><a href="https://www.instagram.com/okno_kultur">Instagram</a><a href="https://t.me/okno_kultur">Telegram</a><a href="#kontakt">So findet ihr uns</a></p>
-    </div>
-  </div>
-
-  <section id="zhizn">
     <div class="wrap">
-      <h2>So ist es bei uns</h2>
-      <div class="gal-head"><p class="note" style="margin:0">Zur Seite wischen</p><span><button class="gal-btn" type="button" data-dir="-1" aria-label="Zurück">←</button><button class="gal-btn" type="button" data-dir="1" aria-label="Weiter">→</button></span></div>
-      <div class="gallery">
+      <div class="gal-head"><p class="note" style="margin:0">Zur Seite wischen</p><span><button class="gal-btn" type="button" data-gal="gal-main" data-dir="-1" aria-label="Zurück">←</button><button class="gal-btn" type="button" data-gal="gal-main" data-dir="1" aria-label="Weiter">→</button></span></div>
+      <div class="gallery" id="gal-main">
         <video src="img/hall.mp4" poster="img/hall_poster.jpg" autoplay muted loop playsinline aria-label="Der Saal von OKNO vor einer Filmvorführung"></video>
         <img src="img/g1.jpg" alt="Party im OKNO" loading="lazy">
         <video src="img/craft.mp4" poster="img/craft_poster.jpg" autoplay muted loop playsinline aria-label="Kreativwerkstatt im OKNO"></video>
@@ -237,7 +240,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
       <details class="ev">
         <summary>
           <span class="date">06.12<small>SO · 17:30</small></span>
-          <span><span class="title">OKNO × Easy Pieces: Roadmovies</span><span class="meta">Vortrag, Gespräch und Drinks · <b class="hot">Tickets gehen weg wie warme Semmeln</b></span></span>
+          <span><span class="title">OKNO × Easy Pieces: Roadmovies</span><span class="meta">Vortrag, Gespräch und Drinks</span></span>
           <span class="sticker">Schon diesen Sonntag</span>
         </summary>
         <div class="body">
@@ -285,11 +288,16 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
       <p class="lead" style="margin-bottom:6px">Eine Probestunde in jeder Gruppe kostet 30 €. Klickt auf einen Kurs, um mehr zu erfahren. Mehr über unsere Lehrerinnen erzählen wir auf <a href="https://www.instagram.com/okno_kultur/">Instagram</a>.</p>
 
       <p class="sub">Für Kinder</p>
+      <div class="gallery course-gal" id="gal-kids">
+        <img src="img/kids.jpg" alt="Kinder im Theaterkurs an der Wendeltreppe" loading="lazy">
+        <video src="img/craft.mp4" poster="img/craft_poster.jpg" autoplay muted loop playsinline aria-label="Kreativwerkstatt: wir basteln Puppen"></video>
+      </div>
 
       <details class="course c-peach">
         <summary>
           <span class="sticker">Plätze frei</span>
           <span class="title">Small Stories Theater Kids</span>
+          <span class="hook">Puppen, Masken, Schattentheater und echte Aufführungen, die sich die Kinder selbst ausdenken und spielen</span>
           <span class="meta">Theaterstudio · 6–9 Jahre · Mo und Mi, 16:45–18:30</span>
           <span class="price">100 € im Monat</span>
         </summary>
@@ -309,6 +317,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
         <summary>
           <span class="sticker">Warteliste</span>
           <span class="title">Animation für Kinder</span>
+          <span class="hook">Wir erwecken Zeichnungen zum Leben und machen eigene Trickfilme</span>
           <span class="meta">Neuer Kurs · Start im Januar</span>
           <span class="price">Details folgen</span>
         </summary>
@@ -325,6 +334,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
         <summary>
           <span class="sticker">Plätze frei</span>
           <span class="title">Small Stories Theater Lab</span>
+          <span class="hook">Theater, Stimme, Bewegung und Kunsttherapie: spielen ganz ohne Bewertung</span>
           <span class="meta">Kreativ- und Theaterstudio für Erwachsene · Mo und Mi, 19:00–21:30</span>
           <span class="price">120 € im Monat</span>
         </summary>
@@ -483,7 +493,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 <script>
 document.querySelectorAll('.gal-btn').forEach(function (b) {
   b.addEventListener('click', function () {
-    var g = document.querySelector('.gallery');
+    var g = document.getElementById(b.dataset.gal) || document.querySelector('.gallery');
     g.scrollBy({ left: Number(b.dataset.dir) * (g.firstElementChild.offsetWidth + 14), behavior: 'smooth' });
   });
 });
