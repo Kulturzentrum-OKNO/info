@@ -49,7 +49,11 @@ nav a:hover { border-bottom-color: var(--ink); }
 .hero-photo { aspect-ratio: 3 / 2; width: 100%; margin-top: 0; object-position: 50% 60%; object-fit: cover; display: block; }
 #zhizn h2 { margin-bottom: 8px; }
 .hero-block { padding-bottom: 8px; }
-.hero-block .hero { padding-top: 30px; padding-bottom: 18px; }
+.hero-block .hero { padding-top: 28px; padding-bottom: 28px; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 36px; align-items: center; }
+.hero-block h1 { font-size: clamp(34px, 5vw, 52px); margin-bottom: 12px; }
+.hero-block .lead { font-size: 18px; margin-bottom: 20px; text-align: left; hyphens: manual; -webkit-hyphens: manual; }
+.hero-media video { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: #111; }
+@media (max-width: 760px) { .hero-block .hero { grid-template-columns: 1fr; gap: 18px; padding-top: 22px; } .hero-media { display: none; } }
 .course-gal { margin: 4px 0 18px; }
 .course-gal > * { width: min(78vw, 300px); }
 .course .hook { grid-column: 1; font-size: 17px; font-weight: 600; line-height: 1.35; margin: 2px 0 2px; max-width: 36em; }
@@ -192,7 +196,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 </header>
 
 <main id="top">
-  <section class="hero-block" id="zhizn">
+  <section class="hero-block" id="top-block">
     <div class="wrap hero">
       <div>
         <h1>Kulturzentrum OKNO</h1>
@@ -204,17 +208,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
         </div>
         <p class="social"><a href="https://www.instagram.com/okno_kultur">Instagram</a><a href="https://t.me/okno_kultur">Telegram</a><a href="#kontakt">So findet ihr uns</a></p>
       </div>
-    </div>
-    <div class="wrap">
-      <div class="gal-head"><p class="note" style="margin:0">Zur Seite wischen</p><span><button class="gal-btn" type="button" data-gal="gal-main" data-dir="-1" aria-label="Zurück">←</button><button class="gal-btn" type="button" data-gal="gal-main" data-dir="1" aria-label="Weiter">→</button></span></div>
-      <div class="gallery" id="gal-main">
-        <video src="img/hall.mp4" poster="img/hall_poster.jpg" autoplay muted loop playsinline aria-label="Der Saal von OKNO vor einer Filmvorführung"></video>
-        <img src="img/g1.jpg" alt="Party im OKNO" loading="lazy">
-        <video src="img/craft.mp4" poster="img/craft_poster.jpg" autoplay muted loop playsinline aria-label="Kreativwerkstatt im OKNO"></video>
-        <img src="img/kids.jpg" alt="Kinder im Theaterkurs an der Wendeltreppe" loading="lazy">
-        <video src="img/guitar.mp4" poster="img/guitar_poster.jpg" autoplay muted loop playsinline aria-label="Akustikkonzert im OKNO"></video>
-        <img src="img/g9.jpg" alt="Konzert im OKNO" loading="lazy" style="object-position:50% 40%">
-      </div>
+      <div class="hero-media"><video src="img/hall.mp4" poster="img/hall_poster.jpg" autoplay muted loop playsinline aria-label="Der Saal von OKNO mit offenen Fenstern"></video></div>
     </div>
   </section>
 
@@ -288,10 +282,6 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
       <p class="lead" style="margin-bottom:6px">Eine Probestunde in jeder Gruppe kostet 30 €. Klickt auf einen Kurs, um mehr zu erfahren. Mehr über unsere Lehrerinnen erzählen wir auf <a href="https://www.instagram.com/okno_kultur/">Instagram</a>.</p>
 
       <p class="sub">Für Kinder</p>
-      <div class="gallery course-gal" id="gal-kids">
-        <img src="img/kids.jpg" alt="Kinder im Theaterkurs an der Wendeltreppe" loading="lazy">
-        <video src="img/craft.mp4" poster="img/craft_poster.jpg" autoplay muted loop playsinline aria-label="Kreativwerkstatt: wir basteln Puppen"></video>
-      </div>
 
       <details class="course c-peach">
         <summary>
@@ -368,6 +358,20 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
           <h3>Zweiter Kurs für eine Person</h3>
           <p>Jedes zweite Abo im selben Monat: 20 € günstiger.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="zhizn">
+    <div class="wrap">
+      <h2>So ist es bei uns</h2>
+      <div class="gal-head"><p class="note" style="margin:0">Zur Seite wischen</p><span><button class="gal-btn" type="button" data-gal="gal-main" data-dir="-1" aria-label="Zurück">←</button><button class="gal-btn" type="button" data-gal="gal-main" data-dir="1" aria-label="Weiter">→</button></span></div>
+      <div class="gallery" id="gal-main">
+        <img src="img/g1.jpg" alt="Party im OKNO" loading="lazy">
+        <video src="img/craft.mp4" poster="img/craft_poster.jpg" autoplay muted loop playsinline aria-label="Kreativwerkstatt im OKNO"></video>
+        <img src="img/kids.jpg" alt="Kinder im Theaterkurs an der Wendeltreppe" loading="lazy">
+        <video src="img/guitar.mp4" poster="img/guitar_poster.jpg" autoplay muted loop playsinline aria-label="Akustikkonzert im OKNO"></video>
+        <img src="img/g9.jpg" alt="Konzert im OKNO" loading="lazy" style="object-position:50% 40%">
       </div>
     </div>
   </section>
