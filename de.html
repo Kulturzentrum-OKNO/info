@@ -221,6 +221,12 @@ section, footer { border-top: 1px solid #e4dbcf; }
 /* hero buttons: white box, black frame, red text */
 .hero-block .actions .btn, .hero-block .actions .btn.ghost { background: var(--paper); border-color: var(--ink); color: var(--red); }
 .hero-block .actions .btn:hover, .hero-block .actions .btn.ghost:hover { background: var(--ink); color: #fff; }
+/* rules inside courses: one fold */
+.allrules { margin-top: 28px; }
+.allrules > summary .title { font-family: var(--display); text-transform: uppercase; font-size: 20px; letter-spacing: .02em; }
+.allrules .rgroup { font-family: var(--display); text-transform: uppercase; font-size: 19px; color: var(--red); margin: 26px 0 6px; }
+.allrules .rgroup:first-child { margin-top: 4px; }
+.allrules h4 { margin: 14px 0 4px; }
 </style>
 </head>
 <body>
@@ -384,14 +390,7 @@ section, footer { border-top: 1px solid #e4dbcf; }
         </div>
       </details>
 
-      <p class="sub">Preise und Rabatte</p>
-      <table class="prices">
-        <tbody>
-          <tr><th>Small Stories Theater Kids</th><td>100 € im Monat</td></tr>
-          <tr><th>Small Stories Theater Lab</th><td>120 € im Monat</td></tr>
-          <tr><th>Jede Probestunde</th><td>30 €</td></tr>
-        </tbody>
-      </table>
+      <p class="sub">Rabatte</p>
       <div class="offers">
         <div>
           <h3>Familienrabatt</h3>
@@ -402,6 +401,43 @@ section, footer { border-top: 1px solid #e4dbcf; }
           <p>Jedes zweite Abo im selben Monat: 20 € günstiger.</p>
         </div>
       </div>
+
+      <details class="rules allrules" id="pravila">
+        <summary><span class="title">Regeln für die Kurse</span></summary>
+        <div class="body">
+          <h3 class="rgroup">Teilnahme</h3>
+          <h4>Aufsicht</h4>
+          <ul>
+            <li>gilt nur während der Kursstunde, vom Beginn bis zum offiziellen Ende;</li>
+            <li>bringt euer Kind bitte pünktlich und holt es direkt nach dem Ende ab: Vor und nach der Stunde gibt es keine Aufsicht;</li>
+            <li>im Notfall ruft bitte die Kursleitung an;</li>
+            <li>wenn jemand anderes das Kind abholt, sagt bitte vorher Bescheid, damit die Kursleitung weiß, wem sie das Kind übergibt.</li>
+          </ul>
+          <h4>Probestunde</h4>
+          <p>Vor dem Kursbeginn könnt ihr eine Probestunde besuchen.</p>
+          <h4>Ferien und Feiertage</h4>
+          <p>Während der Berliner Schulferien und an gesetzlichen Feiertagen finden die Kurse weiter statt. In den Ferien bietet das Kulturzentrum außerdem Kindercamps an, Kursteilnehmer bekommen dafür einen Rabatt.</p>
+          <h3 class="rgroup">Fehlstunden</h3>
+          <h4>Fehlen aus eigenen Gründen</h4>
+          <p>Eine Rückerstattung oder ein Nachholtermin ist nicht vorgesehen (siehe Erklärung zur Zahlung unten).</p>
+          <h4>Fehlen wegen Krankheit</h4>
+          <p>Einmal im Monat könnt ihr eine verpasste Stunde verschieben. Es gibt drei Möglichkeiten:</p>
+          <ul>
+            <li>die Stunde an einem anderen Tag in der Gruppe eurer Kursleitung nachholen, wenn ein Platz frei ist;</li>
+            <li>die Stunde an einem anderen Tag in einem anderen Studio des Zentrums nachholen, wo Plätze frei sind;</li>
+            <li>den Betrag auf den nächsten Monat übertragen: Beim nächsten Abo zahlt ihr eine Stunde weniger.</li>
+          </ul>
+          <h3 class="rgroup">Zahlung und Kündigung</h3>
+          <h4>Die Zahlung erfolgt bis zum 10. jedes Monats</h4>
+          <p>Ihr bezahlt euren Platz in der Gruppe, nicht die einzelnen besuchten Stunden. Der Betrag bleibt gleich, auch wenn ihr einzelne Stunden verpasst oder der Monat Ferien enthält.</p>
+          <h4>Kündigung</h4>
+          <ul>
+            <li>erfolgt schriftlich (per E-Mail, WhatsApp, Telegram oder handschriftlich) bis zum 10. des Monats;</li>
+            <li>die Teilnahme endet zum Ende dieses Monats, der laufende Monat wird trotzdem bezahlt;</li>
+            <li>ohne schriftliche Kündigung laufen Teilnahme und Zahlung automatisch weiter.</li>
+          </ul>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -448,57 +484,6 @@ section, footer { border-top: 1px solid #e4dbcf; }
     </div>
   </section>
 
-  <section id="pravila">
-    <div class="wrap">
-      <h2>Regeln für die Kurse</h2>
-
-      <details class="rules">
-        <summary><span class="title">Teilnahme</span></summary>
-        <div class="body">
-          <h4>Aufsicht</h4>
-          <ul>
-            <li>gilt nur während der Kursstunde, vom Beginn bis zum offiziellen Ende;</li>
-            <li>bringt euer Kind bitte pünktlich und holt es direkt nach dem Ende ab: Vor und nach der Stunde gibt es keine Aufsicht;</li>
-            <li>im Notfall ruft bitte die Kursleitung an;</li>
-            <li>wenn jemand anderes das Kind abholt, sagt bitte vorher Bescheid, damit die Kursleitung weiß, wem sie das Kind übergibt.</li>
-          </ul>
-          <h4>Probestunde</h4>
-          <p>Vor dem Kursbeginn könnt ihr eine Probestunde besuchen.</p>
-          <h4>Ferien und Feiertage</h4>
-          <p>Während der Berliner Schulferien und an gesetzlichen Feiertagen finden die Kurse weiter statt. In den Ferien bietet das Kulturzentrum außerdem Kindercamps an, Kursteilnehmer bekommen dafür einen Rabatt.</p>
-        </div>
-      </details>
-
-      <details class="rules">
-        <summary><span class="title">Fehlstunden</span></summary>
-        <div class="body">
-          <h4>Fehlen aus eigenen Gründen</h4>
-          <p>Eine Rückerstattung oder ein Nachholtermin ist nicht vorgesehen (siehe Erklärung zur Zahlung unten).</p>
-          <h4>Fehlen wegen Krankheit</h4>
-          <p>Einmal im Monat könnt ihr eine verpasste Stunde verschieben. Es gibt drei Möglichkeiten:</p>
-          <ul>
-            <li>die Stunde an einem anderen Tag in der Gruppe eurer Kursleitung nachholen, wenn ein Platz frei ist;</li>
-            <li>die Stunde an einem anderen Tag in einem anderen Studio des Zentrums nachholen, wo Plätze frei sind;</li>
-            <li>den Betrag auf den nächsten Monat übertragen: Beim nächsten Abo zahlt ihr eine Stunde weniger.</li>
-          </ul>
-        </div>
-      </details>
-
-      <details class="rules">
-        <summary><span class="title">Zahlung und Kündigung</span></summary>
-        <div class="body">
-          <h4>Die Zahlung erfolgt bis zum 10. jedes Monats</h4>
-          <p>Ihr bezahlt euren Platz in der Gruppe, nicht die einzelnen besuchten Stunden. Der Betrag bleibt gleich, auch wenn ihr einzelne Stunden verpasst oder der Monat Ferien enthält.</p>
-          <h4>Kündigung</h4>
-          <ul>
-            <li>erfolgt schriftlich (per E-Mail, WhatsApp, Telegram oder handschriftlich) bis zum 10. des Monats;</li>
-            <li>die Teilnahme endet zum Ende dieses Monats, der laufende Monat wird trotzdem bezahlt;</li>
-            <li>ohne schriftliche Kündigung laufen Teilnahme und Zahlung automatisch weiter.</li>
-          </ul>
-        </div>
-      </details>
-    </div>
-  </section>
 
   <section id="kontakt">
     <div class="wrap">
@@ -544,5 +529,6 @@ document.querySelectorAll('.space > img, .space > video').forEach(function(el){
 lb.addEventListener('click',function(e){if(e.target.tagName!=='VIDEO')close();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
 </script>
+<script>document.querySelectorAll('a[href="#pravila"]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('pravila').open=true}));if(location.hash==='#pravila')document.getElementById('pravila').open=true;</script>
 </body>
 </html>
