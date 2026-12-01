@@ -88,6 +88,8 @@ details[open] > summary { border-bottom: 2px solid var(--ink); }
 .body h4:first-child { margin-top: 0; }
 .ev.mk .date { color: #1F5A44; }
 .ev.vt .date { color: #A8431F; }
+.ev { position: relative; }
+.hot { color: var(--red); font-weight: 700; }
 .ev-img { display: block; width: 100%; max-width: 640px; height: auto; margin: 0 0 18px; border: 1px solid #e5e5e5; }
 .cta { margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
 
@@ -219,24 +221,9 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 
       <details class="ev">
         <summary>
-          <span class="date">03.12<small>ЧТ · 18:30</small></span>
-          <span><span class="title">Современная жизнь цвета</span><span class="meta">Лекция Ольги Линден · в зале и онлайн</span></span>
-        </summary>
-        <div class="body">
-          <p>Вторая лекция цикла «Цвет: от истории к ощущению». В зале OKNO и онлайн.</p>
-          <p>Почему один и тот же цвет может вызывать совершенно противоположные чувства? Почему красный бывает не только страстным, но и сдержанным, зелёный не всегда успокаивает, а белый далеко не всегда нейтральный?</p>
-          <p>Мы привыкли считать цвет вопросом вкуса. Но насколько наши предпочтения действительно принадлежат нам? Почему одни цвета становятся символами эпохи, другие выходят из моды, а потом возвращаются?</p>
-          <p>На лекции поговорим о том, как цвет живёт и работает сегодня: о его эмоциональном воздействии, отношениях со светом, пространством и фактурой, о том, как он проявляет себя в интерьере, одежде и окружающем нас мире. И попробуем понять, почему цвет – это не только то, что мы видим, но и то, что мы чувствуем.</p>
-          <h4>Об авторе</h4>
-          <p>Ольга Линден – стилист и декоратор интерьера. С 2014 года работает с частными клиентами, компаниями, артистами, проектами в кино и моде как стилист, художник по костюмам и декоратор. С 2021 года живёт и практикует в Берлине. В основе её работы – внимательное исследование запроса: не только того, как всё должно выглядеть, но и того, какое состояние это должно создавать.</p>
-          <div class="cta"><a class="btn small" href="https://fienta.com/ru/212452">Купить билет на Fienta</a></div>
-        </div>
-      </details>
-
-      <details class="ev">
-        <summary>
           <span class="date">04.12<small>ПТ · 18:30</small></span>
-          <span><span class="title">Пути авангарда</span><span class="meta">Лекция Надежды Ворониной</span></span>
+          <span><span class="title">Пути авангарда</span><span class="meta">Лекция Надежды Ворониной · <b class="hot">успейте купить билет до пятницы</b></span></span>
+          <span class="sticker">Осталось несколько мест</span>
         </summary>
         <div class="body">
           <p>Авангард развивался одновременно в Европе и в России: неровно, по-разному, и всё же с общей чертой. Это была свежая передовая линия, новый подход к искусству, новые медиа и попытка поставить под сомнение академическое образование и «руку художника». Художники путешествовали, знакомились, подсматривали друг у друга и перенимали чужой опыт. Для авангардиста не было ничего запретного: любое действие могло стать актом искусства.</p>
@@ -250,28 +237,13 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
       <details class="ev">
         <summary>
           <span class="date">06.12<small>ВС · 17:30</small></span>
-          <span><span class="title">OKNO × Easy Pieces: роуд-муви</span><span class="meta">Лекция, обсуждение и напитки</span></span>
+          <span><span class="title">OKNO × Easy Pieces: роуд-муви</span><span class="meta">Лекция, обсуждение и напитки · <b class="hot">билеты разбирают как горячие пирожки</b></span></span>
+          <span class="sticker">Уже в это воскресенье</span>
         </summary>
         <div class="body">
           <p>Вечер о фильмах-путешествиях: от вестернов Джона Форда до Денниса Хоппера, Джима Джармуша, Вима Вендерса и братьев Коэн. Сначала лекция, потом обсуждение и напитки.</p>
           <p>Сбор гостей с 17:00, начало в 17:30. Киноклуб ведёт <a href="https://www.instagram.com/5easy_pieces/">Easy Pieces</a>.</p>
           <div class="cta"><a class="btn small" href="https://fienta.com/de/kinoklub-okno-easy-pieces-roud-muvi">Купить билет на Fienta</a></div>
-        </div>
-      </details>
-
-      <details class="ev mk">
-        <summary>
-          <span class="date">08.12<small>ВТ · 19:00</small></span>
-          <span><span class="title">Мастер-класс «Зимняя сказка: новогодний вечер»</span><span class="meta">Рисуем акрилом · для всех от 3 лет</span></span>
-        </summary>
-        <div class="body">
-          <h4>О мастер-классе</h4>
-          <p>Создадим уютный зимний пейзаж на небольшом холсте акриловыми красками: заснеженные деревья, маленькие домики, мягкий свет фонарей и атмосферу сказочного зимнего вечера.</p><p>Шаг за шагом каждый напишет собственную картину. Она украсит дом к Рождеству и Новому году или станет подарком близким и друзьям.</p>
-          <h4>Для кого</h4>
-          <p>Ждём всех от 3 лет: можно прийти с ребёнком, вместе всей семьёй или без детей. Художественный опыт не нужен, все материалы предоставим.</p>
-          <h4>Ведущая</h4>
-          <p>Валерия, художница и преподавательница рисования с академическим образованием. Уже четыре года проводит самые разные арт-мастер-классы.</p>
-          <div class="cta"><a class="btn small" href="https://fienta.com/ru/master-klass-po-risovaniyu-zimnyaya-skazka-novogodniy-vecher">Купить билет на Fienta</a></div>
         </div>
       </details>
 
@@ -335,20 +307,15 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 
       <details class="course c-blue">
         <summary>
-          <span class="sticker">Открыта запись</span>
-          <span class="title">Музыкальная мастерская</span>
-          <span class="meta">Музыка для детей · 6–9 лет · сб, 14:00–15:30</span>
-          <span class="price">Абонемент 100 € в месяц, 80 € для учеников русской субботней школы BGFF e.V.</span>
+          <span class="sticker">Лист ожидания</span>
+          <span class="title">Детская анимация</span>
+          <span class="meta">Новый курс · старт в январе</span>
+          <span class="price">Подробности появятся позже</span>
         </summary>
         <div class="body">
-          <p>Здесь музыка начинается с игры. С первого занятия дети берут в руки настоящие инструменты: маленькие кахоны, бубны, маракасы, колокольчики и ксилофоны. Учатся чувствовать ритм и настроение музыки, слушать друг друга, петь и импровизировать.</p>
-          <ul class="tags"><li>ритм</li><li>слух</li><li>голос и песня</li><li>инструменты Орфа</li><li>сольфеджио</li><li>импровизация</li><li>движение</li><li>артистизм</li></ul>
-          <div class="facts">
-            <div class="fact"><b>Легко и без давления</b>С сольфеджио и первыми нотами знакомимся через игру и весёлые упражнения, а не через зубрёжку.</div>
-            <div class="fact"><b>Свой ансамбль</b>Каждый ребёнок находит свой инструмент, а вместе мы собираем маленький ансамбль и готовим выступления.</div>
-          </div>
-          <p class="teacher"><img class="ava" src="img/nika.jpg" alt="Ника"><span><b>Ведёт Ника</b>, музыкант, вокалистка и автор песен, сертифицированный музыкальный педагог (EMP). Выступает с детства и знает, что музыка – это прежде всего свобода и радость.</span></p>
-          <div class="cta"><a class="btn small" href="https://ig.me/m/okno_kultur">Записаться в Instagram</a><a class="btn small ghost" href="https://t.me/okno_kultur_admin">Telegram</a><a class="btn small ghost" href="mailto:okno@bgff.de?subject=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%20%C2%AB%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F%C2%BB&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%20%C2%AB%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F%C2%BB.%0A%D0%98%D0%BC%D1%8F%20%D1%80%D0%B5%D0%B1%D1%91%D0%BD%D0%BA%D0%B0%20/%20%D0%BC%D0%BE%D1%91%20%D0%B8%D0%BC%D1%8F%3A%0A%D0%92%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82%3A%0A%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%3A">E-mail</a></div>
+          <p>В январе в OKNO запустится курс детской анимации. Подробная информация появится позже.</p>
+          <p>Уже сейчас можно встать в лист ожидания: напишите нам, и мы первыми расскажем о старте курса.</p>
+          <div class="cta"><a class="btn small" href="https://ig.me/m/okno_kultur">Лист ожидания в Instagram</a><a class="btn small ghost" href="https://t.me/okno_kultur_admin">Telegram</a><a class="btn small ghost" href="mailto:okno@bgff.de?subject=%D0%9B%D0%B8%D1%81%D1%82%20%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%3A%20%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D1%8F&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B2%20%D0%BB%D0%B8%D1%81%D1%82%20%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%20%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D0%B8.%0A%D0%98%D0%BC%D1%8F%20%D1%80%D0%B5%D0%B1%D1%91%D0%BD%D0%BA%D0%B0%20/%20%D0%BC%D0%BE%D1%91%20%D0%B8%D0%BC%D1%8F%3A%0A%D0%92%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82%3A%0A%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%3A">E-mail</a></div>
         </div>
       </details>
 
@@ -378,7 +345,6 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
       <table class="prices">
         <tbody>
           <tr><th>Small Stories Theater Kids</th><td>100 € в месяц</td></tr>
-          <tr><th>Музыкальная мастерская</th><td>100 € в месяц</td></tr>
           <tr><th>Small Stories Theater Lab</th><td>120 € в месяц</td></tr>
           <tr><th>Любое пробное занятие</th><td>30 €</td></tr>
         </tbody>
