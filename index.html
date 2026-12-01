@@ -227,6 +227,10 @@ section, footer { border-top: 1px solid #e4dbcf; }
 .allrules .rgroup { font-family: var(--display); text-transform: uppercase; font-size: 19px; color: var(--red); margin: 26px 0 6px; }
 .allrules .rgroup:first-child { margin-top: 4px; }
 .allrules h4 { margin: 14px 0 4px; }
+/* event types, same colours as the December digest */
+.ev.k-lec { --k: #e3231b; } .ev.k-film { --k: #2348c9; } .ev.k-mk { --k: #1e6b45; } .ev.k-conc { --k: #8e1b3a; }
+.ev[class*="k-"] .date { color: var(--k); }
+.kind { display: table; background: var(--k); color: #fff; font-family: var(--display); text-transform: uppercase; font-weight: 500; font-size: 12px; letter-spacing: .08em; line-height: 1; padding: 4px 8px 3px; margin-bottom: 6px; }
 </style>
 </head>
 <body>
@@ -265,10 +269,10 @@ section, footer { border-top: 1px solid #e4dbcf; }
     <div class="wrap">
       <h2><span class="ring ink">Афиша<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
 
-      <details class="ev">
+      <details class="ev k-lec">
         <summary>
           <span class="date">04.12<small>ПТ · 18:30</small></span>
-          <span><span class="title">Пути авангарда</span><span class="meta">Лекция Надежды Ворониной · <b class="hot">успейте купить билет до пятницы</b></span></span>
+          <span><span class="kind">Лекция</span><span class="title">Пути авангарда</span><span class="meta">Лекция Надежды Ворониной · <b class="hot">успейте купить билет до пятницы</b></span></span>
           <span class="sticker">Осталось несколько мест</span>
         </summary>
         <div class="body">
@@ -280,10 +284,10 @@ section, footer { border-top: 1px solid #e4dbcf; }
         </div>
       </details>
 
-      <details class="ev">
+      <details class="ev k-film">
         <summary>
           <span class="date">06.12<small>ВС · 17:30</small></span>
-          <span><span class="title">OKNO × Easy Pieces: роуд-муви</span><span class="meta">Лекция, обсуждение и напитки</span></span>
+          <span><span class="kind">Кинолекция</span><span class="title">OKNO × Easy Pieces: роуд-муви</span><span class="meta">Лекция, обсуждение и напитки</span></span>
           <span class="sticker">Уже в это воскресенье</span>
         </summary>
         <div class="body">
@@ -293,10 +297,10 @@ section, footer { border-top: 1px solid #e4dbcf; }
         </div>
       </details>
 
-      <details class="ev mk">
+      <details class="ev k-mk">
         <summary>
           <span class="date">15.12<small>ВТ · 17:00</small></span>
-          <span><span class="title">Мастер-класс «Магия Рождества: нарисуй свою ёлку»</span><span class="meta">Рисуем акрилом · для всех от 3 лет</span></span>
+          <span><span class="kind">Мастер-класс</span><span class="title">«Магия Рождества: нарисуй свою ёлку»</span><span class="meta">Рисуем акрилом · для всех от 3 лет</span></span>
         </summary>
         <div class="body">
           <h4>О мастер-классе</h4>
@@ -309,10 +313,10 @@ section, footer { border-top: 1px solid #e4dbcf; }
         </div>
       </details>
 
-      <details class="ev">
+      <details class="ev k-film">
         <summary>
           <span class="date">19.12<small>СБ · 19:00</small></span>
-          <span><span class="title">OKNO × Easy Pieces: рождественская киноигра</span><span class="meta">Командная игра с призами</span></span>
+          <span><span class="kind">Киноигра</span><span class="title">OKNO × Easy Pieces: рождественская киноигра</span><span class="meta">Командная игра с призами</span></span>
         </summary>
         <div class="body">
           <p>Играем командами по рождественским фильмам, команды собираются случайно. Подойдёт и тем, кто играет впервые. Будут призы!</p>
@@ -321,10 +325,10 @@ section, footer { border-top: 1px solid #e4dbcf; }
         </div>
       </details>
 
-      <details class="ev">
+      <details class="ev k-conc">
         <summary>
           <span class="date">20.12<small>ВС · 19:00</small></span>
-          <span><span class="title">Меня зовут Маша: акустический концерт</span><span class="meta">Новый альбом, старый альбом и всё, что было между ними</span></span>
+          <span><span class="kind">Концерт</span><span class="title">Меня зовут Маша: акустический концерт</span><span class="meta">Новый альбом, старый альбом и всё, что было между ними</span></span>
           <span class="sticker">Скоро в продаже</span>
         </summary>
         <div class="body">
