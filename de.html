@@ -207,6 +207,13 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 .course.c-peach .tags li, .course.c-peach .fact { background: var(--peach); }
 .course.c-yellow .tags li, .course.c-yellow .fact { background: var(--yellow); }
 .course.c-lilac .tags li, .course.c-lilac .fact { background: var(--lilac); }
+header { background: #f3ece4; }
+.hero-block h1 { color: var(--ink); }
+.hero-block .actions .btn { background: var(--red); border-color: var(--red); color: #fff; }
+.hero-block .actions .btn.ghost { background: var(--paper); border-color: var(--red); color: var(--red); }
+.hero-block .actions .btn.ghost:hover { background: var(--red); color: #fff; }
+.rent-sub { font-family: var(--display); text-transform: uppercase; font-size: clamp(22px, 3.4vw, 30px); line-height: 1.1; margin: -6px 0 12px; }
+#kurse h2, #miete h2 { color: var(--red); }
 </style>
 </head>
 <body>
@@ -307,7 +314,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 
   <section id="kurse">
     <div class="wrap">
-      <h2><span class="ring">Kurse<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
+      <h2><span class="ring ink">Kurse<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
       <p class="lead" style="margin-bottom:6px">Kommt zu uns zum Spielen, Gestalten und Ausprobieren! Die erste Probestunde in jeder Gruppe kostet 30 €, und wenn es euch gefällt, bleibt ihr einfach dabei. Klickt auf einen Kurs, um mehr zu erfahren. Über unsere Lehrerinnen erzählen wir mit viel Liebe auf <a href="https://www.instagram.com/okno_kultur/">Instagram</a>.</p>
 
       <p class="sub"><span class="chip">Für Kinder</span></p>
@@ -393,7 +400,8 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 
   <section id="miete">
     <div class="wrap">
-      <h2>Der Raum von <span class="ring">OKNO<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span> für eure Ideen</h2>
+      <h2><span class="ring ink">Raummiete<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
+      <h3 class="rent-sub">Der Raum von OKNO für eure Ideen</h3>
       <p class="lead" style="margin-bottom:10px">OKNO ist ein gemütlicher Ort, den ihr für eure Vorträge, Workshops, Konzerte, Treffen und Vorführungen nutzen könnt. Wir geben euch gern Raum und Zeit und helfen, wenn ihr möchtet, auch bei der Organisation.</p>
       <h3 class="s">Was euch erwartet</h3>
       <p style="margin:0">Ein Raum auf zwei Etagen, im Saal bis zu 40 Gäste. Beamer, Leinwand und Tonanlage sind vorhanden.</p>
@@ -435,7 +443,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 
   <section id="pravila">
     <div class="wrap">
-      <h2><span class="ring">Regeln<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span> für die Kurse</h2>
+      <h2>Regeln für die Kurse</h2>
 
       <details class="rules">
         <summary><span class="title">Teilnahme</span></summary>
@@ -485,23 +493,9 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
     </div>
   </section>
 
-  <section id="zhizn">
-    <div class="wrap">
-      <h2><span class="ring">So ist es bei uns<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
-      <div class="gal-head"><p class="note" style="margin:0">Zur Seite wischen</p><span><button class="gal-btn" type="button" data-gal="gal-main" data-dir="-1" aria-label="Zurück">←</button><button class="gal-btn" type="button" data-gal="gal-main" data-dir="1" aria-label="Weiter">→</button></span></div>
-      <div class="gallery" id="gal-main">
-        <img src="img/g1.jpg" alt="Party im OKNO" loading="lazy">
-        <video src="img/craft.mp4" poster="img/craft_poster.jpg" autoplay muted loop playsinline aria-label="Kreativwerkstatt im OKNO"></video>
-        <img src="img/kids.jpg" alt="Kinder im Theaterkurs an der Wendeltreppe" loading="lazy">
-        <video src="img/guitar.mp4" poster="img/guitar_poster.jpg" autoplay muted loop playsinline aria-label="Akustikkonzert im OKNO"></video>
-        <img src="img/g9.jpg" alt="Konzert im OKNO" loading="lazy" style="object-position:50% 40%">
-      </div>
-    </div>
-  </section>
-
   <section id="kontakt">
     <div class="wrap">
-      <h2><span class="ring">So findet ihr uns<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
+      <h2>So findet ihr uns</h2>
       <div class="find">
         <div>
           <h3>Adresse</h3>

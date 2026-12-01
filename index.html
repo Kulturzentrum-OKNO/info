@@ -207,6 +207,13 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 .course.c-peach .tags li, .course.c-peach .fact { background: var(--peach); }
 .course.c-yellow .tags li, .course.c-yellow .fact { background: var(--yellow); }
 .course.c-lilac .tags li, .course.c-lilac .fact { background: var(--lilac); }
+header { background: #f3ece4; }
+.hero-block h1 { color: var(--ink); }
+.hero-block .actions .btn { background: var(--red); border-color: var(--red); color: #fff; }
+.hero-block .actions .btn.ghost { background: var(--paper); border-color: var(--red); color: var(--red); }
+.hero-block .actions .btn.ghost:hover { background: var(--red); color: #fff; }
+.rent-sub { font-family: var(--display); text-transform: uppercase; font-size: clamp(22px, 3.4vw, 30px); line-height: 1.1; margin: -6px 0 12px; }
+#kurse h2, #miete h2 { color: var(--red); }
 </style>
 </head>
 <body>
@@ -307,7 +314,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 
   <section id="kurse">
     <div class="wrap">
-      <h2><span class="ring">Курсы<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
+      <h2><span class="ring ink">Курсы<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
       <p class="lead" style="margin-bottom:6px">Приходите к нам играть, творить и пробовать новое! Первое пробное занятие в любой группе стоит 30 €, а если понравится, можно остаться с нами. Нажмите на курс, чтобы узнать больше, а о наших преподавателях мы с любовью рассказываем в <a href="https://www.instagram.com/okno_kultur/">Instagram</a>.</p>
 
       <p class="sub"><span class="chip">Для детей</span></p>
@@ -393,7 +400,8 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 
   <section id="miete">
     <div class="wrap">
-      <h2>Пространство <span class="ring">OKNO<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span> для ваших идей</h2>
+      <h2><span class="ring ink">Аренда<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
+      <h3 class="rent-sub">Пространство OKNO для ваших идей</h3>
       <p class="lead" style="margin-bottom:10px">OKNO — это уютная площадка, которую вы можете использовать для своих лекций, мастер-классов, концертов, встреч и показов. Мы с радостью дадим вам место и время и, если нужно, поможем с организацией.</p>
       <h3 class="s">Что вас ждёт</h3>
       <p style="margin:0">Двухэтажное пространство, в зале до 40 зрителей. Есть проектор, экран и аудиосистема.</p>
@@ -435,7 +443,7 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
 
   <section id="pravila">
     <div class="wrap">
-      <h2><span class="ring">Правила<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span> посещения курсов</h2>
+      <h2>Правила посещения курсов</h2>
 
       <details class="rules">
         <summary><span class="title">Посещение занятий</span></summary>
@@ -485,23 +493,9 @@ footer { border-top: 2px solid var(--ink); padding: 24px 0 40px; font-size: 14px
     </div>
   </section>
 
-  <section id="zhizn">
-    <div class="wrap">
-      <h2><span class="ring">Как у нас<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
-      <div class="gal-head"><p class="note" style="margin:0">Листайте вбок</p><span><button class="gal-btn" type="button" data-gal="gal-main" data-dir="-1" aria-label="Назад">←</button><button class="gal-btn" type="button" data-gal="gal-main" data-dir="1" aria-label="Вперёд">→</button></span></div>
-      <div class="gallery" id="gal-main">
-        <img src="img/g1.jpg" alt="Вечеринка в OKNO" loading="lazy">
-        <video src="img/craft.mp4" poster="img/craft_poster.jpg" autoplay muted loop playsinline aria-label="Творческая мастерская в OKNO"></video>
-        <img src="img/kids.jpg" alt="Дети на занятии театральной студии у винтовой лестницы" loading="lazy">
-        <video src="img/guitar.mp4" poster="img/guitar_poster.jpg" autoplay muted loop playsinline aria-label="Акустический концерт в OKNO"></video>
-        <img src="img/g9.jpg" alt="Концерт в OKNO" loading="lazy" style="object-position:50% 40%">
-      </div>
-    </div>
-  </section>
-
   <section id="kontakt">
     <div class="wrap">
-      <h2><span class="ring">Как нас найти<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
+      <h2>Как нас найти</h2>
       <div class="find">
         <div>
           <h3>Адрес</h3>
