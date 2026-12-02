@@ -42,6 +42,7 @@ header { border-bottom: 2px solid var(--ink); }
 nav { display: flex; gap: 6px 20px; flex-wrap: wrap; font-weight: 500; font-size: 15px; }
 nav a { text-decoration: none; border-bottom: 2px solid transparent; }
 nav a.lang { font-weight: 700; border: 2px solid var(--ink); padding: 0 6px; }
+nav a.lang.on { background: var(--ink); color: var(--paper); }
 nav a.lang:hover { background: var(--ink); color: var(--paper); }
 nav a:hover { border-bottom-color: var(--ink); }
 
@@ -251,6 +252,7 @@ section, footer { border-top: 1px solid #e4dbcf; }
       <a href="#kontakt">Contact</a>
       <a class="lang" href="./" lang="ru" hreflang="ru">RU</a>
       <a class="lang" href="de.html" lang="de" hreflang="de">DE</a>
+      <a class="lang on" href="en.html" lang="en" hreflang="en" aria-current="page">EN</a>
     </nav>
   </div>
 </header>
