@@ -241,12 +241,17 @@ section, footer { border-top: 1px solid #e4dbcf; }
 .ev .body .fact b { color: var(--k); }
 .ev .body .fact p { margin: 0 0 6px; } .ev .body .fact p:last-child { margin-bottom: 0; }
 .pack.c-rose { background: #fde4e2; } .pack.c-sun { background: #f8e7a8; } .packs.party { margin-bottom: 12px; } .party-rules { margin: 0 0 28px; padding-left: 20px; } .party-rules li { margin: 4px 0; }
+.brand-wrap { display: flex; align-items: center; gap: 18px; }
+.brand-wrap .brand span { display: none; }
+.bgff { display: block; padding-left: 18px; border-left: 1px solid #e4dbcf; }
+.bgff img { height: 34px; width: auto; display: block; }
+@media (max-width: 600px) { .brand-wrap { gap: 12px; } .bgff { padding-left: 12px; } .bgff img { height: 30px; } .brand span { display: none; } }
 </style>
 </head>
 <body>
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#top"><img src="logo.png" alt="OKNO"><span>Kulturzentrum</span></a>
+    <div class="brand-wrap"><a class="brand" href="#top"><img src="logo.png" alt="OKNO"><span>Kulturzentrum</span></a><a class="bgff" href="https://www.bgff.de/" target="_blank" rel="noopener" aria-label="BGFF e.V."><img src="img/bgff.png" alt="BGFF e.V."></a></div>
     <nav aria-label="Menü">
       <a href="#miete">Raummiete</a>
       <a href="#kontakt">Kontakt</a>
@@ -352,7 +357,7 @@ section, footer { border-top: 1px solid #e4dbcf; }
 </main>
 
 <footer>
-  <div class="wrap">Kulturzentrum OKNO – ein Projekt des BGFF e.V., Berlin</div>
+  <div class="wrap">Kulturzentrum OKNO – ein Projekt des <a href="https://www.bgff.de/" target="_blank" rel="noopener">BGFF e.V.</a>, Berlin</div>
 </footer>
 <script>
 document.querySelectorAll('.gal-btn').forEach(function (b) {
