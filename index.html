@@ -269,6 +269,8 @@ section, footer { border-top: 1px solid #e4dbcf; }
 .more .mb { font-size: 15px; } .more .tags li { background: #f6efe6; }
 .ph { background: repeating-linear-gradient(45deg, #f4ece2, #f4ece2 12px, #efe5d8 12px, #efe5d8 24px); border: 2px dashed #cdbfae; display: flex; align-items: center; justify-content: center; text-align: center; color: #8a7f73; font-size: 14px; font-weight: 600; padding: 10px; aspect-ratio: 4/3; }
 .ph.soon { background: #fbe9a6; border: 0; color: #111; font-family: var(--display); text-transform: uppercase; font-size: clamp(26px, 3vw, 36px); letter-spacing: .02em; }
+.toaf { text-align: left; hyphens: manual; margin: 26px 0 0; padding: 14px 18px; border: 1px solid #e4dbcf; background: #fff; font-weight: 600; }
+.toaf a { color: #e0201b; white-space: nowrap; }
 h2.plain { font-family: var(--display); text-transform: uppercase; font-size: clamp(28px, 4vw, 40px); margin: 0 0 6px; }
 .steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; margin-top: 16px; }
 .steps figure { margin: 0; } .steps .sp { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; } .steps figcaption { font-size: 15px; margin-top: 8px; } .steps figcaption b { display: block; }
@@ -388,8 +390,84 @@ h2.plain { font-family: var(--display); text-transform: uppercase; font-size: cl
           </div>
         </article>
       </div>
+      <p class="toaf">Кроме курсов у нас проходят лекции, кино и концерты. <a href="#afisha">Смотреть афишу →</a></p>
     </div>
   </section>
+
+  <section id="zanyatie">
+    <div class="wrap">
+      <h2 class="plain">Small Stories Theater: занятия и спектакли</h2>
+      <p class="lead">На занятиях мы играем и пробуем, а потом выходим на сцену с отчётными спектаклями.</p>
+      <p class="sub"><span class="chip">Дети · Small Stories Theater Kids</span></p>
+      <div class="steps"><figure><img class="sp" src="img/kurse/kids_ekran.jpg" alt="Экран в тёмном зале и гирлянда" loading="lazy"><figcaption><b>Смотрим мультфильмы</b> и обсуждаем их на занятии</figcaption></figure><figure><img class="sp" src="img/kurse/kids_teni.jpg" alt="Дети держат круглые экраны с цветными картинками" loading="lazy"><figcaption><b>Летний отчётный показ</b> театр теней, перед каникулами</figcaption></figure><figure><img class="sp" src="img/kurse/kids_pokaz.jpg" alt="Зрители смотрят детский теневой спектакль" loading="lazy"><figcaption><b>Летний отчётный показ</b> для родителей и друзей</figcaption></figure></div>
+      <p class="sub"><span class="chip">Взрослые · Small Stories Theater Lab</span></p>
+      <div class="steps"><figure><img class="sp" src="img/kurse/lab_teni.jpg" alt="Светящийся экран с тенями растений и фигурок" loading="lazy"><figcaption><b>Театр теней</b> на занятии</figcaption></figure><figure><img class="sp" src="img/kurse/lab_etyud_cvet.jpg" alt="Участница лежит на ковре в сине-зелёном свете" loading="lazy"><figcaption><b>Этюд</b> на занятии</figcaption></figure><figure><img class="sp" src="img/kurse/lab_gorodok.jpg" alt="Картонный городок с куклами на сцене" loading="lazy"><figcaption><b>«Тойбеле и её демоны»</b> отчётный спектакль, ноябрь 2025</figcaption></figure><figure><img class="sp" src="img/kurse/lab_dvizhenie.jpg" alt="Участницы двигаются с чёрной тканью" loading="lazy"><figcaption><b>Музыкальный спектакль</b> с Юлией Мельник, в рамках занятий</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section id="vedut">
+    <div class="wrap">
+      <h2 class="plain">Кто ведёт Small Stories Theater</h2>
+      <div class="who">
+        <img src="img/kurse/maria_teni.jpg" alt="Мария Ясиновер у стены с тенями-персонажами">
+        <div>
+          <h3>Мария Ясиновер</h3>
+          <p class="role">Режиссёр, актриса и педагог. Ведёт Small Stories Theater Kids и Lab.</p>
+          <p><b>Гости студии.</b> Дважды в месяц к детям приходят друзья из мира театра: художник-кукольник, педагог по вокалу. Во взрослую группу каждый месяц приходят приглашённые профессионалы театра.</p>
+        </div>
+      </div>
+      <p class="lead" style="margin-top:18px">Детскую анимацию ведёт другой преподаватель. Скоро познакомим вас поближе.</p>
+      <p class="sub">Скидки</p>
+      <div class="offers">
+        <div>
+          <h3>Семейная скидка</h3>
+          <p>Родитель и ребёнок – скидка 20%.<br>Второй ребёнок в семье – скидка 20%.<br>Третий ребёнок в семье – скидка 30%.</p>
+        </div>
+        <div>
+          <h3>Второй курс для одного человека</h3>
+          <p>Любой второй абонемент в тот же месяц – скидка 20 €.</p>
+        </div>
+      </div>
+
+      <details class="rules allrules" id="pravila">
+        <summary><span class="title">Правила посещения курсов</span></summary>
+        <div class="body">
+          <h3 class="rgroup">Посещение занятий</h3>
+          <h4>Присмотр за ребёнком</h4>
+          <ul>
+            <li>действует только во время самого занятия, с начала и до официального окончания;</li>
+            <li>приводите ребёнка точно к началу и забирайте сразу после окончания: до и после занятия присмотр студией не обеспечивается;</li>
+            <li>в случае ЧП звоните преподавателю;</li>
+            <li>если ребёнка забирает кто-то другой, сообщите об этом заранее, чтобы преподаватель знал, кому передаёт ребёнка.</li>
+          </ul>
+          <h4>Пробное занятие</h4>
+          <p>Перед началом занятий можно посетить одно пробное занятие.</p>
+          <h4>Каникулы и праздники</h4>
+          <p>Во время берлинских школьных каникул и государственных праздников занятия продолжаются. На каникулах культурный центр также предлагает детские лагеря, участники курса могут посещать их со скидкой.</p>
+          <h3 class="rgroup">Пропуски</h3>
+          <h4>Пропуск по своим причинам</h4>
+          <p>Ни возврат оплаты, ни перенос занятия не предусмотрены (см. пояснение об оплате ниже).</p>
+          <h4>Пропуск по болезни</h4>
+          <p>Вы можете один раз в месяц перенести пропущенное занятие. Доступны три варианта:</p>
+          <ul>
+            <li>отработать занятие в другой день в группе вашего преподавателя, если есть свободное место;</li>
+            <li>отработать занятие в другой день в любой другой студии центра, где есть свободные места;</li>
+            <li>перенести стоимость занятия на следующий месяц: при оплате следующего абонемента вы оплачиваете на одно занятие меньше.</li>
+          </ul>
+          <h3 class="rgroup">Оплата и отказ от занятий</h3>
+          <h4>Оплата вносится до 10-го числа каждого месяца</h4>
+          <p>Это оплата за ваше место в группе, а не за конкретно посещённые занятия. Сумма не меняется ни если вы пропускаете отдельные занятия, ни в месяцы с каникулами.</p>
+          <h4>Отказ от занятий</h4>
+          <ul>
+            <li>оформляется письменно (по email, в WhatsApp, в Telegram или от руки) до 10-го числа месяца;</li>
+            <li>занятия прекращаются с конца этого месяца, оплата за текущий месяц при этом всё равно вносится;</li>
+            <li>если письменный отказ не подан, участие и оплата продолжаются автоматически.</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </section>
+
 
   <section id="afisha">
     <div class="wrap">
@@ -449,80 +527,6 @@ h2.plain { font-family: var(--display); text-transform: uppercase; font-size: cl
       <p class="note">Билеты можно купить по ссылке в карточке события. Новые события и даты мы публикуем здесь, на сайте, и в наших соцсетях: <a href="https://www.instagram.com/okno_kultur">Instagram</a> и <a href="https://t.me/okno_kultur">Telegram</a>.</p>
     </div>
   </section>
-
-  <section id="zanyatie">
-    <div class="wrap">
-      <h2 class="plain">Занятия и спектакли</h2>
-      <p class="lead">На занятиях мы играем и пробуем, а потом выходим на сцену с отчётными спектаклями.</p>
-      <p class="sub"><span class="chip">Дети · Small Stories Theater Kids</span></p>
-      <div class="steps"><figure><img class="sp" src="img/kurse/kids_ekran.jpg" alt="Экран в тёмном зале и гирлянда" loading="lazy"><figcaption><b>Смотрим мультфильмы</b> и обсуждаем их на занятии</figcaption></figure><figure><img class="sp" src="img/kurse/kids_teni.jpg" alt="Дети держат круглые экраны с цветными картинками" loading="lazy"><figcaption><b>Летний отчётный показ</b> театр теней, перед каникулами</figcaption></figure><figure><img class="sp" src="img/kurse/kids_pokaz.jpg" alt="Зрители смотрят детский теневой спектакль" loading="lazy"><figcaption><b>Летний отчётный показ</b> для родителей и друзей</figcaption></figure></div>
-      <p class="sub"><span class="chip">Взрослые · Small Stories Theater Lab</span></p>
-      <div class="steps"><figure><img class="sp" src="img/kurse/lab_teni.jpg" alt="Светящийся экран с тенями растений и фигурок" loading="lazy"><figcaption><b>Театр теней</b> на занятии</figcaption></figure><figure><img class="sp" src="img/kurse/lab_etyud_cvet.jpg" alt="Участница лежит на ковре в сине-зелёном свете" loading="lazy"><figcaption><b>Этюд</b> на занятии</figcaption></figure><figure><img class="sp" src="img/kurse/lab_gorodok.jpg" alt="Картонный городок с куклами на сцене" loading="lazy"><figcaption><b>«Тойбеле и её демоны»</b> отчётный спектакль, ноябрь 2025</figcaption></figure><figure><img class="sp" src="img/kurse/lab_dvizhenie.jpg" alt="Участницы двигаются с чёрной тканью" loading="lazy"><figcaption><b>Музыкальный спектакль</b> с Юлией Мельник, в рамках занятий</figcaption></figure></div>
-    </div>
-  </section>
-
-  <section id="vedut">
-    <div class="wrap">
-      <h2 class="plain">Кто ведёт</h2>
-      <div class="who">
-        <img src="img/kurse/maria_teni.jpg" alt="Мария Ясиновер у стены с тенями-персонажами">
-        <div>
-          <h3>Мария Ясиновер</h3>
-          <p class="role">Режиссёр, актриса и педагог. Ведёт Small Stories Theater Kids и Lab.</p>
-          <p><b>Гости студии.</b> Дважды в месяц к детям приходят друзья из мира театра: художник-кукольник, педагог по вокалу. Во взрослую группу каждый месяц приходят приглашённые профессионалы театра.</p>
-        </div>
-      </div>
-      <p class="sub">Скидки</p>
-      <div class="offers">
-        <div>
-          <h3>Семейная скидка</h3>
-          <p>Родитель и ребёнок – скидка 20%.<br>Второй ребёнок в семье – скидка 20%.<br>Третий ребёнок в семье – скидка 30%.</p>
-        </div>
-        <div>
-          <h3>Второй курс для одного человека</h3>
-          <p>Любой второй абонемент в тот же месяц – скидка 20 €.</p>
-        </div>
-      </div>
-
-      <details class="rules allrules" id="pravila">
-        <summary><span class="title">Правила посещения курсов</span></summary>
-        <div class="body">
-          <h3 class="rgroup">Посещение занятий</h3>
-          <h4>Присмотр за ребёнком</h4>
-          <ul>
-            <li>действует только во время самого занятия, с начала и до официального окончания;</li>
-            <li>приводите ребёнка точно к началу и забирайте сразу после окончания: до и после занятия присмотр студией не обеспечивается;</li>
-            <li>в случае ЧП звоните преподавателю;</li>
-            <li>если ребёнка забирает кто-то другой, сообщите об этом заранее, чтобы преподаватель знал, кому передаёт ребёнка.</li>
-          </ul>
-          <h4>Пробное занятие</h4>
-          <p>Перед началом занятий можно посетить одно пробное занятие.</p>
-          <h4>Каникулы и праздники</h4>
-          <p>Во время берлинских школьных каникул и государственных праздников занятия продолжаются. На каникулах культурный центр также предлагает детские лагеря, участники курса могут посещать их со скидкой.</p>
-          <h3 class="rgroup">Пропуски</h3>
-          <h4>Пропуск по своим причинам</h4>
-          <p>Ни возврат оплаты, ни перенос занятия не предусмотрены (см. пояснение об оплате ниже).</p>
-          <h4>Пропуск по болезни</h4>
-          <p>Вы можете один раз в месяц перенести пропущенное занятие. Доступны три варианта:</p>
-          <ul>
-            <li>отработать занятие в другой день в группе вашего преподавателя, если есть свободное место;</li>
-            <li>отработать занятие в другой день в любой другой студии центра, где есть свободные места;</li>
-            <li>перенести стоимость занятия на следующий месяц: при оплате следующего абонемента вы оплачиваете на одно занятие меньше.</li>
-          </ul>
-          <h3 class="rgroup">Оплата и отказ от занятий</h3>
-          <h4>Оплата вносится до 10-го числа каждого месяца</h4>
-          <p>Это оплата за ваше место в группе, а не за конкретно посещённые занятия. Сумма не меняется ни если вы пропускаете отдельные занятия, ни в месяцы с каникулами.</p>
-          <h4>Отказ от занятий</h4>
-          <ul>
-            <li>оформляется письменно (по email, в WhatsApp, в Telegram или от руки) до 10-го числа месяца;</li>
-            <li>занятия прекращаются с конца этого месяца, оплата за текущий месяц при этом всё равно вносится;</li>
-            <li>если письменный отказ не подан, участие и оплата продолжаются автоматически.</li>
-          </ul>
-        </div>
-      </details>
-    </div>
-  </section>
-
 
   <section id="novosti">
     <div class="wrap">
