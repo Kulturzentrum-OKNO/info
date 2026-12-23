@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kulturzentrum OKNO</title>
+<title>Черновик сайта OKNO</title>
+<meta name="claude:search" content="Черновик главной страницы сайта культурного центра в Берлине. Сначала курсы с фото и фактами, затем как проходит занятие, кто ведёт, афиша, новости, аренда и контакты. Штриховые блоки отмечают места для фотографий.">
 <link rel="alternate" hreflang="de" href="de.html">
 <link rel="alternate" hreflang="en" href="en.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -246,6 +247,78 @@ section, footer { border-top: 1px solid #e4dbcf; }
 .bgff { display: block; padding-left: 18px; border-left: 1px solid #e4dbcf; }
 .bgff img { height: 34px; width: auto; display: block; }
 @media (max-width: 600px) { .brand-wrap { gap: 12px; } .bgff { padding-left: 12px; } .bgff img { height: 30px; } .brand span { display: none; } }
+
+/* draft: courses first */
+.kick { font-weight: 700; font-size: 13px; letter-spacing: .28em; text-transform: uppercase; margin: 0 0 10px; }
+.hero h1 { font-size: clamp(34px, 5vw, 56px); }
+.hero-media figure { margin: 0; background: #fff; padding: 12px 12px 10px; border: 1px solid #111; transform: rotate(-1.5deg); box-shadow: 6px 6px 0 #e4dbcf; }
+.hero-media img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+.hslides { position: relative; }
+.hslides .hs { display: none; } .hslides .hs.on { display: block; animation: hsin .6s ease; }
+@keyframes hsin { from { opacity: 0; } to { opacity: 1; } }
+.hdots { position: absolute; right: 8px; bottom: 6px; display: flex; gap: 0; }
+.hdots button { width: 18px; height: 22px; border: 0; background: none; padding: 0; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.hdots i { width: 9px; height: 9px; border-radius: 50%; border: 1px solid #111; background: #fff; display: block; }
+.hdots button.on i { background: #e0201b; border-color: #e0201b; }
+.nrow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 14px; max-width: 560px; } .ncard p { text-align: left; hyphens: none; -webkit-hyphens: none; }
+.nfig { margin: 0; } .nfig img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; } .nfig figcaption { font-size: 13px; color: #6b6259; margin-top: 6px; }
+.who p { text-align: left; hyphens: none; -webkit-hyphens: none; }
+.mfig { margin: 16px 0 0; max-width: 460px; } .who .mfig img { width: 100%; height: auto; max-width: none; aspect-ratio: 4/3; object-fit: cover; display: block; border-radius: 0; background: none; padding: 0; } .mfig figcaption { font-size: 13px; color: #6b6259; margin-top: 6px; } .mfig figcaption b { color: #111; }
+.hero-media figcaption { font-size: 13px; color: #6b6259; margin-top: 8px; padding-right: 90px; }
+.hero-media img.full { object-fit: contain; background: #17120e; }
+.kgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 22px; align-items: start; }
+.kcard { position: relative; background: #fff; border: 1px solid #e4dbcf; border-top: 10px solid var(--peach); }
+.kcard.c-lilac { border-top-color: var(--lilac); } .kcard.c-yellow { border-top-color: var(--yellow); }
+.kp { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; } .kcard .ph { border-width: 0 0 2px; }
+.kc-in { padding: 18px 18px 16px; }
+.kcard .sticker { top: -14px; right: 14px; }
+.kt { font-family: var(--display); text-transform: uppercase; color: var(--red); font-size: 24px; line-height: 1.1; margin: 0 0 6px; }
+.kh { font-weight: 600; margin: 0 0 12px; line-height: 1.35; }
+.kf { margin: 0 0 14px; display: grid; gap: 6px; }
+.kf div { display: grid; grid-template-columns: 92px 1fr; gap: 8px; font-size: 15px; line-height: 1.35; }
+.kf dt { color: var(--muted); } .kf dd { margin: 0; }
+.kcard .cta { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.more summary { cursor: pointer; font-weight: 700; font-size: 15px; text-decoration: underline; list-style: none; }
+.more summary::-webkit-details-marker { display: none; }
+.more .mb { font-size: 15px; text-align: left; hyphens: none; -webkit-hyphens: none; padding-top: 6px; } .more .mb > p, .more .mb > .tags { padding-left: 18px; padding-right: 18px; } .more .mb > p:first-child { margin-top: 12px; } .more .mb p, .more .mb .fact { text-align: left; hyphens: none; -webkit-hyphens: none; } .more .tags li { background: #f6efe6; }
+.ph { background: repeating-linear-gradient(45deg, #f4ece2, #f4ece2 12px, #efe5d8 12px, #efe5d8 24px); border: 2px dashed #cdbfae; display: flex; align-items: center; justify-content: center; text-align: center; color: #8a7f73; font-size: 14px; font-weight: 600; padding: 10px; aspect-ratio: 4/3; }
+.ph.soon { background: #fbe9a6; border: 0; color: #111; font-family: var(--display); text-transform: uppercase; font-size: clamp(26px, 3vw, 36px); letter-spacing: .02em; }
+.toaf { text-align: left; hyphens: manual; margin: 26px 0 0; padding: 14px 18px; border: 1px solid #e4dbcf; background: #fff; font-weight: 600; }
+.toaf a { color: #e0201b; white-space: nowrap; }
+#animaciya .who { display: block; } #animaciya .who img { width: 100%; max-width: 320px; aspect-ratio: 1; object-fit: cover; margin-bottom: 12px; }
+#animaciya video.kp { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; background: #fff; }
+#animaciya .kgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+@media (max-width: 760px) { #animaciya .kgrid { grid-template-columns: minmax(0, 1fr); } }
+.more .mb-sub { padding: 0 18px; margin: 18px 0 8px; font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: #8a7f73; }
+.steps.mini { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0 18px 18px; }
+.steps.mini figcaption { font-size: 13px; line-height: 1.35; margin-top: 4px; }
+.evening { margin: 18px 0 28px; font-size: 19px; line-height: 1.6; text-align: left; }
+.ering { position: relative; display: inline-block; padding: 0 4px; margin: 4px 0 0 14px; color: #111; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.ering .oval { position: absolute; left: -14px; top: -8px; width: calc(100% + 28px); height: calc(100% + 18px); overflow: visible; color: #e0201b; pointer-events: none; }
+.ering:hover { color: #e0201b; }
+h2.plain { font-family: var(--display); text-transform: uppercase; font-size: clamp(28px, 4vw, 40px); margin: 0 0 6px; }
+.steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; margin-top: 16px; }
+.steps figure { margin: 0; } .steps .sp { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; } .steps figcaption { font-size: 15px; margin-top: 8px; } .steps figcaption b { display: block; }
+.who { display: grid; grid-template-columns: minmax(0,360px) 1fr; gap: 26px; align-items: start; margin-top: 16px; }
+.who img { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 14px; background: var(--peach); }
+.who h3 { font-family: var(--display); text-transform: uppercase; font-size: 28px; margin: 0 0 4px; color: var(--red); }
+.who .role { font-weight: 600; margin-top: 0; }
+.todo { border: 2px dashed #cdbfae; padding: 10px 14px; color: #8a7f73; }
+@media (max-width: 640px) { .who { grid-template-columns: 1fr; } .who img { max-width: 100%; } }
+.news { display: grid; gap: 16px; margin-top: 16px; }
+.ncard { display: grid; grid-template-columns: minmax(0,260px) minmax(0,1fr); gap: 20px; background: #fff; border: 1px solid #e4dbcf; padding: 14px; }
+.ncard .logos { grid-column: 1 / -1; background: #fff; border-top: 1px solid #e4dbcf; padding-top: 12px; }
+.logos p { text-align: left; margin: 0 0 8px; font-size: 14px; color: var(--muted); }
+.lstrip img { display: block; width: 100%; height: auto; } .lstrip .ln { display: none; }
+@media (max-width: 640px) { .lstrip .lw { display: none; } .lstrip .ln { display: block; margin-bottom: 10px; } .lstrip .ln + .ln { width: 100%; } }
+.ncard > * { min-width: 0; }
+.ncard h3 { margin: 4px 0 6px; font-size: 20px; } .ncard p { margin: 0; }
+.np { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+.q { font-style: normal; background: #fff1b8; color: #7a5b00; font-size: 12px; font-weight: 700; padding: 1px 6px; margin-left: 4px; white-space: nowrap; }
+.sup { font-size: 14px; color: var(--muted); margin-top: 10px !important; }
+.nd { font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--red); }
+@media (max-width: 640px) { .ncard { grid-template-columns: 1fr; } }
+#vedut, #animaciya, #skidki, #novosti { border-top: 1px solid #e4dbcf; }
 </style>
 </head>
 <body>
@@ -253,10 +326,10 @@ section, footer { border-top: 1px solid #e4dbcf; }
   <div class="wrap bar">
     <div class="brand-wrap"><a class="brand" href="#top"><img src="logo.png" alt="OKNO"><span>Kulturzentrum</span></a><a class="bgff" href="https://www.bgff.de/" target="_blank" rel="noopener" aria-label="BGFF e.V."><img src="img/bgff.png" alt="BGFF e.V."></a></div>
     <nav aria-label="Меню">
-      <a href="#afisha">Афиша</a>
       <a href="#kurse">Курсы</a>
+      <a href="#afisha">Афиша</a>
+      <a href="#novosti">Новости</a>
       <a href="#miete">Аренда</a>
-      <a href="#pravila">Правила</a>
       <a href="#kontakt">Контакты</a>
       <a class="lang on" href="./" lang="ru" hreflang="ru" aria-current="page">RU</a>
       <a class="lang" href="de.html" lang="de" hreflang="de">DE</a>
@@ -269,98 +342,56 @@ section, footer { border-top: 1px solid #e4dbcf; }
   <section class="hero-block" id="top-block">
     <div class="wrap hero">
       <div>
-        <h1>Kulturzentrum OKNO</h1>
-        <p class="where">Brunnenstraße 69 <span>·</span> Berlin-Mitte <span>·</span> U8 Voltastraße</p>
-        <p class="lead">Культурный центр в Берлин-Митте: лекции, кино, концерты и мастер-классы, а ещё курсы для детей и взрослых.</p>
+        <p class="kick">Kulturzentrum OKNO</p>
+        <h1>Театральные курсы для детей и взрослых в Берлин-Митте</h1>
+        <p class="where">Brunnenstraße 69 <span>·</span> U8 Voltastraße</p>
+        <p class="evening">А по вечерам у нас <a class="ering" href="#afisha">лекции, кино и концерты<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M215 10 C 330 8, 396 38, 392 80 C 388 126, 292 152, 196 150 C 96 148, 8 126, 10 80 C 12 38, 92 10, 240 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a></p>
         <div class="actions">
-          <a class="btn" href="#afisha">Афиша</a>
-          <a class="btn ghost" href="#kurse">Курсы для детей и взрослых</a>
+          <a class="btn" href="#kurse">Записаться на пробное</a>
+          <a class="btn ghost" href="#afisha">Афиша</a>
         </div>
-        <p class="social"><a href="https://www.instagram.com/okno_kultur">Instagram</a><a href="https://t.me/okno_kultur">Telegram</a><a href="#kontakt">Как нас найти</a></p>
+        <p class="social"><a href="https://t.me/okno_kultur">Telegram</a><a href="https://www.instagram.com/okno_kultur">Instagram</a><a href="#kontakt">Как нас найти</a></p>
       </div>
-      <div class="hero-media"><video src="img/hall.mp4" poster="img/hall_poster.jpg" autoplay muted loop playsinline aria-label="Зал OKNO с открытыми окнами"></video></div>
+      <div class="hero-media"><figure class="hslides"><div class="hs on"><img src="img/kurse/otchet.jpg" alt="Дети и взрослые студии после вертепа на сцене OKNO"><figcaption>Наш вертеп, 21 декабря 2026</figcaption></div><div class="hs"><img class="full" src="img/kurse/vertep_kukly.jpg" alt="Куклы для вертепа" loading="lazy"><figcaption>Куклы для вертепа, сделали сами</figcaption></div><div class="hs"><img src="img/kurse/kids_maski.jpg" alt="Дети в масках зверей на занятии" loading="lazy"><figcaption>Маски зверей на занятии Kids</figcaption></div><div class="hs"><img src="img/kurse/lab_kukly.jpg" alt="Взрослые с куклами и декорациями" loading="lazy"><figcaption>Театр кукол в Lab</figcaption></div><div class="hdots"><button type="button" aria-label="Фото 1" class="on"><i></i></button><button type="button" aria-label="Фото 2"><i></i></button><button type="button" aria-label="Фото 3"><i></i></button><button type="button" aria-label="Фото 4"><i></i></button></div></figure></div>
     </div>
   </section>
 
-  <section id="afisha">
-    <div class="wrap">
-      <h2><span class="ring ink">Афиша<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
 
-
-      <details class="ev k-film">
-        <summary>
-          <span class="date">Январь<small>дата позже</small></span>
-          <span><span class="kind">Кинолекция</span><span class="title">OKNO × Easy Pieces: роуд-муви</span><span class="meta">Лекция, обсуждение и напитки</span></span>
-          <span class="sticker">Перенос</span>
-        </summary>
-        <div class="body">
-          <p class="hook">Вечер о фильмах-путешествиях: от вестернов Джона Форда до Джармуша, Вендерса и братьев Коэн.</p>
-          <ul class="tags"><li>роуд-муви</li><li>лекция</li><li>обсуждение</li><li>напитки</li></ul>
-          <div class="facts">
-            <div class="fact"><b>Как проходит вечер</b><p>Сначала лекция, потом обсуждаем фильмы и общаемся за напитками. Сбор гостей с 17:00, начало в 17:30.</p></div>
-            <div class="fact"><b>Кто ведёт</b><p>Киноклуб <a href="https://www.instagram.com/5easy_pieces/">Easy Pieces</a>.</p></div>
-          </div>
-          <p class="hook" style="margin-top:14px">Лекция переносится на январь. Дату объявим позже.</p>
-        </div>
-      </details>
-
-      <p class="note">Билеты можно купить по ссылке в карточке события. Новые события и даты мы публикуем здесь, на сайте, и в наших соцсетях: <a href="https://www.instagram.com/okno_kultur">Instagram</a> и <a href="https://t.me/okno_kultur">Telegram</a>.</p>
-    </div>
-  </section>
 
   <section id="kurse">
     <div class="wrap">
       <h2><span class="ring ink">Курсы<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
-      <p class="lead" style="margin-bottom:6px">Приходите к нам играть, творить и пробовать новое! Первое пробное занятие в любой группе стоит 30 €, а если понравится, можно остаться с нами. Нажмите на курс, чтобы узнать больше, а о наших преподавателях мы с любовью рассказываем в <a href="https://www.instagram.com/okno_kultur/">Instagram</a>.</p>
-
-      <p class="sub"><span class="chip">Для детей</span></p>
-
-      <details class="course c-peach">
-        <summary>
-          <span class="sticker">Открыта запись</span>
-          <span class="title">Small Stories Theater Kids</span>
-          <span class="hook">Куклы, маски, театр теней и настоящие спектакли, которые дети придумывают и играют сами</span>
-          <span class="meta">Театральная студия для детей 6–9 лет. Две группы на выбор: в понедельник или в среду, с 16:45 до 18:30.</span>
-          <span class="price">Абонемент 100 € в месяц</span>
-        </summary>
-        <div class="body">
+      <p class="lead" style="margin-bottom:6px">Театральная студия Small Stories Theater для детей и взрослых, а с января ещё и детская анимация. Первое пробное занятие в любой группе стоит 30 €.</p>
+      <div class="kgrid">
+        <article class="kcard c-peach">
+          <img class="kp" src="img/kurse/kids_maski.jpg" alt="Дети в самодельных масках зверей на занятии">
+          <div class="kc-in">
+            <span class="sticker">Открыта запись</span>
+            <h3 class="kt">Small Stories Theater Kids</h3>
+            <p class="kh">Куклы, маски, театр теней и спектакли, которые дети придумывают и играют сами</p>
+            <dl class="kf"><div><dt>Возраст</dt><dd>6–9 лет</dd></div><div><dt>Когда</dt><dd>ПН или СР, 16:45–18:30 (две группы на выбор)</dd></div><div><dt>Стоимость</dt><dd>100 € в месяц, пробное занятие 30 €</dd></div><div><dt>Ведёт</dt><dd>Мария Ясиновер</dd></div></dl>
+            <div class="cta"><a class="btn small" href="https://t.me/okno_kultur_admin">Записаться в Telegram</a><a class="btn small ghost" href="https://ig.me/m/okno_kultur">Instagram</a><a class="btn small ghost" href="mailto:okno@bgff.de?subject=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%20%C2%ABSmall%20Stories%20Theater%20Kids%C2%BB&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%20%C2%ABSmall%20Stories%20Theater%20Kids%C2%BB.%0A%D0%98%D0%BC%D1%8F%20%D1%80%D0%B5%D0%B1%D1%91%D0%BD%D0%BA%D0%B0%20/%20%D0%BC%D0%BE%D1%91%20%D0%B8%D0%BC%D1%8F%3A%0A%D0%92%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82%3A%0A%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%3A">E-mail</a></div>
+            <details class="more"><summary>Подробнее о курсе</summary><div class="mb">
           <p>Здесь рождаются маленькие истории. Дети мастерят кукол, примеряют маски, оживляют тени на стене и придумывают сказки, которые потом сами разыгрывают. А по дороге учатся говорить ясно и смело, слышать свой голос, чувствовать тело и петь.</p>
           <ul class="tags"><li>актёрское мастерство</li><li>речь и дикция</li><li>голос</li><li>песня</li><li>движение и тело</li><li>театр теней</li><li>маски</li><li>куклы</li><li>сторителлинг</li></ul>
           <div class="facts">
             <div class="fact"><b>Гости студии</b>Дважды в месяц к нам заглядывают друзья из мира театра. С художником-кукольником дети создают своих героев, а с педагогом по вокалу разучивают песни.</div>
             <div class="fact"><b>Наши спектакли</b>Из детских фантазий вырастают настоящие спектакли. Мы ставим их вместе и играем для мам, пап, бабушек и всех, кто нам дорог.</div>
           </div>
-          <p class="teacher"><img class="ava" src="img/maria.jpg" alt="Мария Ясиновер"><span><b>Ведёт Мария Ясиновер</b>, режиссёр, актриса и педагог.</span></p>
-          <div class="cta"><a class="btn small" href="https://ig.me/m/okno_kultur">Записаться в Instagram</a><a class="btn small ghost" href="https://t.me/okno_kultur_admin">Telegram</a><a class="btn small ghost" href="mailto:okno@bgff.de?subject=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%20%C2%ABSmall%20Stories%20Theater%20Kids%C2%BB&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%20%C2%ABSmall%20Stories%20Theater%20Kids%C2%BB.%0A%D0%98%D0%BC%D1%8F%20%D1%80%D0%B5%D0%B1%D1%91%D0%BD%D0%BA%D0%B0%20/%20%D0%BC%D0%BE%D1%91%20%D0%B8%D0%BC%D1%8F%3A%0A%D0%92%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82%3A%0A%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%3A">E-mail</a></div>
-        </div>
-      </details>
-
-      <details class="course c-yellow">
-        <summary>
-          <span class="sticker">Лист ожидания</span>
-          <span class="title">Детская анимация</span>
-          <span class="hook">Учимся оживлять рисунки и создавать свои мультфильмы</span>
-          <span class="meta">Совсем новый курс для детей, стартуем в январе!</span>
-          <span class="price">Подробности скоро, а в лист ожидания можно уже сейчас</span>
-        </summary>
-        <div class="body">
-          <p>В январе в OKNO запустится курс детской анимации. Подробная информация появится позже.</p>
-          <p>Уже сейчас можно встать в лист ожидания: напишите нам, и мы первыми расскажем о старте курса.</p>
-          <div class="cta"><a class="btn small" href="https://ig.me/m/okno_kultur">Лист ожидания в Instagram</a><a class="btn small ghost" href="https://t.me/okno_kultur_admin">Telegram</a><a class="btn small ghost" href="mailto:okno@bgff.de?subject=%D0%9B%D0%B8%D1%81%D1%82%20%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%3A%20%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D1%8F&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B2%20%D0%BB%D0%B8%D1%81%D1%82%20%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%20%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D0%B8.%0A%D0%98%D0%BC%D1%8F%20%D1%80%D0%B5%D0%B1%D1%91%D0%BD%D0%BA%D0%B0%20/%20%D0%BC%D0%BE%D1%91%20%D0%B8%D0%BC%D1%8F%3A%0A%D0%92%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82%3A%0A%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%3A">E-mail</a></div>
-        </div>
-      </details>
-
-      <p class="sub"><span class="chip">Для взрослых</span></p>
-
-      <details class="course c-lilac">
-        <summary>
-          <span class="sticker">Открыта запись</span>
-          <span class="title">Small Stories Theater Lab</span>
-          <span class="hook">Театр, голос, движение и арт-терапия: здесь можно играть без оценок</span>
-          <span class="meta">Для взрослых, которые хотят играть, творить и немного выдохнуть. Две группы на выбор: в понедельник или в среду, с 19:00 до 21:30.</span>
-          <span class="price">Абонемент 120 € в месяц</span>
-        </summary>
-        <div class="body">
+                    <p class="mb-sub">Как проходят занятия и показы</p>
+          <div class="steps mini"><figure><img class="sp" src="img/kurse/vertep_kukly.jpg" alt="Куклы для вертепа: ангелы, овечки, Мария и младенец" loading="lazy"><figcaption><b>Куклы для нашего вертепа</b> создаём их вместе с художниками</figcaption></figure><figure><img class="sp" src="img/kurse/kids_ekran.jpg" alt="Экран в тёмном зале и гирлянда" loading="lazy"><figcaption><b>Знакомимся с анимацией</b> смотрим короткие фильмы важных художников-аниматоров</figcaption></figure><figure><img class="sp" src="img/kurse/kids_leto.jpg" alt="Дети с расписными картонными коробками на сцене" loading="lazy"><figcaption><b>Летний отчётный показ</b> для родителей и друзей</figcaption></figure><figure><img class="sp" src="img/kurse/kids_pokaz.jpg" alt="Родители и друзья смотрят детский показ" loading="lazy"><figcaption><b>На показе</b> зрители: родители и друзья</figcaption></figure></div>
+</div></details>
+          </div>
+        </article>
+        <article class="kcard c-lilac">
+          <img class="kp" src="img/kurse/lab_kukly.jpg" alt="Взрослая группа ведёт картонных кукол">
+          <div class="kc-in">
+            <span class="sticker">Открыта запись</span>
+            <h3 class="kt">Small Stories Theater Lab</h3>
+            <p class="kh">Театр, голос, движение и арт-терапия: здесь можно играть без оценок</p>
+            <dl class="kf"><div><dt>Для кого</dt><dd>взрослые любого возраста</dd></div><div><dt>Когда</dt><dd>ПН или СР, 19:00–21:30 (две группы на выбор)</dd></div><div><dt>Стоимость</dt><dd>120 € в месяц, пробное занятие 30 €</dd></div><div><dt>Ведёт</dt><dd>Мария Ясиновер</dd></div></dl>
+            <div class="cta"><a class="btn small" href="https://t.me/okno_kultur_admin">Записаться в Telegram</a><a class="btn small ghost" href="https://ig.me/m/okno_kultur">Instagram</a><a class="btn small ghost" href="mailto:okno@bgff.de?subject=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%20%C2%ABSmall%20Stories%20Theater%20Lab%C2%BB&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%20%C2%ABSmall%20Stories%20Theater%20Lab%C2%BB.%0A%D0%98%D0%BC%D1%8F%20%D1%80%D0%B5%D0%B1%D1%91%D0%BD%D0%BA%D0%B0%20/%20%D0%BC%D0%BE%D1%91%20%D0%B8%D0%BC%D1%8F%3A%0A%D0%92%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82%3A%0A%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%3A">E-mail</a></div>
+            <details class="more"><summary>Подробнее о курсе</summary><div class="mb">
           <p>Студия для тех, кто хочет выдохнуть и побыть в творческом процессе без ожиданий, без оценок и без необходимости что-то уметь заранее. Здесь можно играть, пробовать новое, слушать себя и быть разными. Мы рады людям любого возраста.</p>
           <ul class="tags"><li>актёрское мастерство</li><li>движение</li><li>голос</li><li>театр теней</li><li>театр кукол</li><li>маски</li><li>клоунада</li><li>сторителлинг</li><li>арт-терапия</li></ul>
           <p>Через методы театра и арт-терапии мы учимся подбирать ключик к своему играющему ребёнку и своей креативности.</p>
@@ -368,11 +399,70 @@ section, footer { border-top: 1px solid #e4dbcf; }
             <div class="fact"><b>Показы</b>Наши этюды и идеи вырастают в показы, которые мы играем и для друзей, и для широкой публики.</div>
             <div class="fact"><b>Гости</b>Каждый месяц приходят приглашённые профессионалы театра.</div>
           </div>
-          <p class="teacher"><img class="ava" src="img/maria.jpg" alt="Мария Ясиновер"><span><b>Ведёт Мария Ясиновер</b>, режиссёр, актриса и педагог.</span></p>
-          <div class="cta"><a class="btn small" href="https://ig.me/m/okno_kultur">Записаться в Instagram</a><a class="btn small ghost" href="https://t.me/okno_kultur_admin">Telegram</a><a class="btn small ghost" href="mailto:okno@bgff.de?subject=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%20%C2%ABSmall%20Stories%20Theater%20Lab%C2%BB&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%20%C2%ABSmall%20Stories%20Theater%20Lab%C2%BB.%0A%D0%98%D0%BC%D1%8F%20%D1%80%D0%B5%D0%B1%D1%91%D0%BD%D0%BA%D0%B0%20/%20%D0%BC%D0%BE%D1%91%20%D0%B8%D0%BC%D1%8F%3A%0A%D0%92%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82%3A%0A%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%3A">E-mail</a></div>
-        </div>
-      </details>
+                    <p class="mb-sub">Как проходят занятия и спектакли</p>
+          <div class="steps mini"><figure><img class="sp" src="img/kurse/lab_teni.jpg" alt="Светящийся экран с тенями растений и фигурок" loading="lazy"><figcaption><b>Театр теней</b> на занятии</figcaption></figure><figure><img class="sp" src="img/kurse/lab_etyud_cvet.jpg" alt="Участница лежит на ковре в сине-зелёном свете" loading="lazy"><figcaption><b>Этюд</b> на занятии</figcaption></figure><figure><img class="sp" src="img/kurse/lab_dvizhenie.jpg" alt="Участницы двигаются с чёрной тканью" loading="lazy"><figcaption><b>Музыкальный спектакль</b> с Юлией Мельник, в рамках занятий</figcaption></figure><figure><img class="sp" src="img/kurse/lab_gorodok.jpg" alt="Картонный городок с куклами на сцене" loading="lazy"><figcaption><b>«Тойбеле и её демоны»</b> ноябрь 2025: спектакль и куклы созданы участницами курса</figcaption></figure></div>
+</div></details>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
+  <section id="vedut">
+    <div class="wrap">
+      <h2 class="plain">Кто ведёт Small Stories Theater</h2>
+      <div class="who">
+        <img src="img/kurse/maria_teni.jpg" alt="Мария Ясиновер у стены с тенями-персонажами">
+        <div>
+          <h3>Мария Ясиновер</h3>
+          <p class="role">Актриса, режиссёр и педагог. Ведёт Small Stories Theater Kids и Lab.</p>
+          <p>Работает с куклами, объектами, масками и сторителлингом. Окончила школу Arthaus.berlin, где изучала арт-терапевтические техники и клоунаду для развития креативности.</p>
+          <p><b>Гости студии.</b> Дважды в месяц к детям приходят друзья из мира театра: художник-кукольник, педагог по вокалу. Во взрослую группу каждый месяц приходят приглашённые профессионалы театра.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="animaciya">
+    <div class="wrap">
+      <h2 class="plain">Детская анимация</h2>
+      <div class="kgrid">
+        <article class="kcard c-yellow">
+          <video class="kp" src="img/kurse/anim_horse.mp4" poster="img/kurse/anim_horse.jpg" autoplay muted loop playsinline aria-label="Кадры из анимационного фильма Елизаветы Абрамишвили: лошадь и человек идут рядом"></video>
+          <div class="kc-in">
+            <span class="sticker">Открыта запись</span>
+            <h3 class="kt">Анимационная лаборатория</h3>
+            <p class="kh">Рисуем, лепим и снимаем покадрово, а потом вместе делаем свой мультфильм</p>
+            <dl class="kf"><div><dt>Возраст</dt><dd>8–12 лет</dd></div><div><dt>Группа</dt><dd>6–8 детей</dd></div><div><dt>Пробное</dt><dd>16 января (сб) в 14:00, регулярное расписание скоро</dd></div><div><dt>Стоимость</dt><dd>пробное занятие 30 €, абонемент скоро расскажем</dd></div><div><dt>Ведёт</dt><dd>Елизавета Абрамишвили</dd></div></dl>
+            <div class="cta"><a class="btn small" href="https://t.me/okno_kultur_admin">Записаться на пробное в Telegram</a><a class="btn small ghost" href="https://ig.me/m/okno_kultur">Instagram</a><a class="btn small ghost" href="mailto:okno@bgff.de?subject=%D0%9F%D1%80%D0%BE%D0%B1%D0%BD%D0%BE%D0%B5%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5%3A%20%D0%90%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BB%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%BE%D0%B5%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5%20%D0%B2%20%D0%90%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%BB%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%B8%2016%20%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F.%0A%D0%98%D0%BC%D1%8F%20%D1%80%D0%B5%D0%B1%D1%91%D0%BD%D0%BA%D0%B0%20/%20%D0%BC%D0%BE%D1%91%20%D0%B8%D0%BC%D1%8F%3A%0A%D0%92%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82%3A%0A%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%3A">E-mail</a></div>
+            <details class="more"><summary>Подробнее о курсе</summary><div class="mb">
+          <p>Дети пробуют разные способы оживить картинку: рисунок, краски, пластилин, бумагу, коллаж, ткань и обычные предметы. Учатся придумывать персонажей и снимать покадрово.</p>
+          <p>Постепенно лаборатория превращается в маленькую анимационную студию. Вместе придумываем историю, рисуем раскадровку, делаем героев и декорации, снимаем, озвучиваем и монтируем.</p>
+          <p>Каждый может побыть сценаристом, художником, аниматором, режиссёром, оператором или звукорежиссёром. В конце каждого цикла устраиваем показ готовых мультфильмов.</p>
+                    <p class="mb-sub">Работы Елизаветы Абрамишвили</p>
+          <div class="steps mini"><figure><img class="sp" src="img/kurse/anim_ptitsy.jpg" alt="Лист с покадровыми фазами полёта птицы тушью" loading="lazy"><figcaption><b>Полёт птицы</b> покадрово, тушью</figcaption></figure><figure><img class="sp" src="img/kurse/anim_siluety.jpg" alt="Лист с чёрными силуэтами человека в движении" loading="lazy"><figcaption><b>Силуэты в движении</b> кадр за кадром</figcaption></figure></div>
+</div></details>
+          </div>
+        </article>
+        <div class="anim-who">
+          <p class="sub" style="margin-top:0">Кто ведёт</p>
+          <div class="who">
+            <img src="img/kurse/liza.jpg" alt="Елизавета Абрамишвили">
+            <div>
+              <h3>Елизавета Абрамишвили</h3>
+              <p class="role">Художница из Берлина, работает с анимацией, цифровым искусством и интерактивными инсталляциями.</p>
+              <p>Начинала с академического рисунка и живописи. Окончила Catalyst – Institute for Creative Arts and Technology в Берлине по специальности Visual Effects, Digital Arts and Animation. Больше всего её занимает движение: как оно оживляет рисунок или предмет и даёт ему характер.</p>
+              <p>На занятиях для неё главное, чтобы детям было интересно пробовать, искать своё решение и радоваться самому процессу.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skidki">
+    <div class="wrap">
       <p class="sub">Скидки</p>
       <div class="offers">
         <div>
@@ -421,6 +511,85 @@ section, footer { border-top: 1px solid #e4dbcf; }
           </ul>
         </div>
       </details>
+      <p class="toaf">Кроме курсов у нас проходят лекции, кино и концерты. <a href="#afisha">Смотреть афишу →</a></p>
+    </div>
+  </section>
+
+  <section id="afisha">
+    <div class="wrap">
+      <h2><span class="ring ink">Афиша<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
+
+
+      <details class="ev k-film">
+        <summary>
+          <span class="date">08.01<small>пт</small></span>
+          <span><span class="kind">Кино</span><span class="title">OKNO × Easy Pieces</span><span class="meta">Тема, время и билеты скоро</span></span>
+          <span class="sticker">Подробности скоро</span>
+        </summary>
+        <div class="body">
+          <p class="hook">Новый вечер с <a href="https://www.instagram.com/5easy_pieces/">Easy Pieces</a>. Тему, время и билеты скоро объявим.</p>
+        </div>
+      </details>
+
+      <details class="ev k-lec">
+        <summary>
+          <span class="date">09.01<small>сб 16:30</small></span>
+          <span><span class="kind">Книжный клуб</span><span class="title">«Голландский дом» Энн Пэтчетт</span><span class="meta">Книжный клуб с Ниной Калаус · 16:30–18:30</span></span>
+          <span class="sticker">Скоро в продаже</span>
+        </summary>
+        <div class="body">
+          <p class="hook">Читаем и обсуждаем роман Энн Пэтчетт «Голландский дом». Ведёт Нина Калаус.</p>
+        </div>
+      </details>
+
+      <details class="ev k-lec">
+        <summary>
+          <span class="date">14.01<small>чт</small></span>
+          <span><span class="kind">Клуб</span><span class="title">Клуб драматургии</span><span class="meta">Читаем и обсуждаем пьесы</span></span>
+          <span class="sticker">Подробности скоро</span>
+        </summary>
+        <div class="body">
+          <p class="hook">Время и подробности скоро объявим.</p>
+        </div>
+      </details>
+
+      <details class="ev k-conc">
+        <summary>
+          <span class="date">21.01<small>чт 19:00</small></span>
+          <span><span class="kind">Концерт</span><span class="title">Zorkiy &amp; Lipatov: Quiet Songs</span><span class="meta">Тихие песни</span></span>
+        </summary>
+        <div class="body">
+          <p class="hook">Тихие песни в OKNO: концерт Zorkiy &amp; Lipatov.</p>
+          <div class="cta"><a class="btn small" href="https://fienta.com/zorkiy-lipatov-in-berlin">Купить билет на Fienta</a></div>
+        </div>
+      </details>
+
+      <details class="ev k-lec">
+        <summary>
+          <span class="date">22.01<small>пт 18:30</small></span>
+          <span><span class="kind">Литературная лекция</span><span class="title">За что мы любим Гарри Поттера</span><span class="meta">Лекция Нины Калаус · 18:30–20:30</span></span>
+          <span class="sticker">Скоро в продаже</span>
+        </summary>
+        <div class="body">
+          <p class="hook">Литературная лекция о том, за что мы любим Гарри Поттера. Ведёт Нина Калаус.</p>
+        </div>
+      </details>
+
+      <p class="note">Билеты можно купить по ссылке в карточке события. Новые события и даты мы публикуем здесь, на сайте, и в наших соцсетях: <a href="https://www.instagram.com/okno_kultur">Instagram</a> и <a href="https://t.me/okno_kultur">Telegram</a>.</p>
+    </div>
+  </section>
+
+  <section id="novosti">
+    <div class="wrap">
+      <h2><span class="ring ink">Новости<svg class="oval" aria-hidden="true" viewBox="0 0 400 160" preserveAspectRatio="none"><path d="M30 92 C 22 40, 140 12, 230 16 C 330 20, 392 52, 384 96 C 376 140, 260 152, 170 148 C 80 144, 14 126, 22 84 C 28 56, 70 38, 120 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
+      <p class="lead">Новости и жизнь студии: что мы делали на занятиях, показы, новые наборы.</p>
+      <div class="news">
+        <article class="ncard">
+          <img class="np" src="img/kurse/otchet.jpg" alt="Дети и взрослые студии после вертепа на сцене OKNO">
+          <div><span class="nd">21 декабря 2026</span><h3>Вертеп: заключительный спектакль декабря</h3><p>Перед каникулами детские и взрослые группы Small Stories Theater вместе сыграли вертеп. Он стал заключительным спектаклем декабря. Вертеп мы поставили в рамках гранта, который выиграли OKNO и Small Stories Theater.</p><p style="margin-top:12px">А ещё к детям приходил Дед Мороз: поздравил всех с праздником и раздал подарки.</p></div>
+        <div class="logos"><p>При поддержке Aktionsfonds Quartiersmanagement Brunnenstraße</p><div class="lstrip"><img class="lw" src="img/kurse/qm_logos.png" alt="Логотипы: Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen; Städtebauförderung; Quartiersmanagement; Quartiersmanagement Brunnenstraße; Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen; Bezirksamt Mitte; Berlin"><img class="ln" src="img/kurse/qm_logos_1.png" alt=""><img class="ln" src="img/kurse/qm_logos_2.png" alt=""></div></div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -491,8 +660,8 @@ section, footer { border-top: 1px solid #e4dbcf; }
         </div>
         <div>
           <h3>Запись и вопросы</h3>
-          <p><a href="https://www.instagram.com/okno_kultur/">Instagram @okno_kultur</a><br>
-          <a href="https://t.me/okno_kultur_admin">Telegram @okno_kultur_admin</a><br>
+          <p><a href="https://t.me/okno_kultur_admin">Telegram @okno_kultur_admin</a><br>
+          <a href="https://www.instagram.com/okno_kultur/">Instagram @okno_kultur</a><br>
           <a href="mailto:okno@bgff.de">okno@bgff.de</a></p>
           <p class="note" style="margin-top:0">Пишите в личные сообщения или на почту.</p>
         </div>
@@ -525,5 +694,11 @@ lb.addEventListener('click',function(e){if(e.target.tagName!=='VIDEO')close();})
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
 </script>
 <script>document.querySelectorAll('a[href="#pravila"]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('pravila').open=true}));if(location.hash==='#pravila')document.getElementById('pravila').open=true;</script>
+<script>
+(function(){var f=document.querySelector('.hslides');if(!f)return;var s=f.querySelectorAll('.hs'),d=f.querySelectorAll('.hdots button'),i=0,t;
+function go(n){s[i].classList.remove('on');d[i].classList.remove('on');i=(n+s.length)%s.length;s[i].classList.add('on');d[i].classList.add('on');}
+function run(){clearInterval(t);t=setInterval(function(){go(i+1)},4500);}
+d.forEach(function(b,k){b.addEventListener('click',function(){go(k);run();});});run();})();
+</script>
 </body>
 </html>
